@@ -1,301 +1,301 @@
 [
  {
   "numero": "1",
-  "texto": "Ambito de aplicación",
+  "texto": "Este Código se aplicará a las Contravenciones previstas en esta Ley y que se cometan dentro del territorio de la provincia de Salta.",
   "libro": "Libro I — Parte General",
   "explicacion": "Define que este Código se aplica a las contravenciones (faltas menores, no delitos) cometidas dentro del territorio de la provincia de Salta.",
   "palabras": ""
  },
  {
   "numero": "2",
-  "texto": "Aplicación del Código Penal",
+  "texto": "La parte general del Código Penal y el Código Procesal Penal de la provincia de Salta, se aplicarán supletoriamente para la interpretación de esta Ley, en caso de insuficiencia u oscuridad de sus disposiciones.",
   "libro": "Libro I — Parte General",
   "explicacion": "Si algo no está claro en el Código Contravencional, se usan como apoyo el Código Penal y el Código Procesal Penal de la provincia.",
   "palabras": ""
  },
  {
   "numero": "3",
-  "texto": "Límite de Punibilidad",
+  "texto": "Las contravenciones son dolosas o culposas. La forma culposa debe estar prevista expresamente en la Ley.",
   "libro": "Libro I — Parte General",
   "explicacion": "Las contravenciones pueden cometerse a propósito (dolo) o por descuido/negligencia (culpa).",
   "palabras": ""
  },
  {
   "numero": "4",
-  "texto": "Personas excluídas",
+  "texto": "No son punibles:\na) Los menores de dieciséis (16) años de edad.\nb) Los inimputables en el momento del hecho.\nc) Los que obraren mediando error invencible acerca de una característica constitutiva del tipo contravencional.",
   "libro": "Libro I — Parte General",
   "explicacion": "No son punibles los menores de 16 años, los inimputables en el momento del hecho y quienes obren por error invencible.",
   "palabras": "menores inimputables error"
  },
  {
   "numero": "5",
-  "texto": "Tentativa",
+  "texto": "La tentativa de contravención no será punible.",
   "libro": "Libro I — Parte General",
   "explicacion": "La tentativa de contravención no es punible.",
   "palabras": "tentativa"
  },
  {
   "numero": "6",
-  "texto": "Participación",
+  "texto": "Los coautores, instigadores y cómplices primarios de una contravención serán sancionados con la misma pena que el autor. A los cómplices secundarios les corresponderá desde un tercio a la mitad de la pena prevista para el autor de la contravención.",
   "libro": "Libro I — Parte General",
   "explicacion": "Coautores, instigadores y cómplices primarios reciben la misma pena que el autor. Los cómplices secundarios, de un tercio a la mitad.",
   "palabras": "coautor instigador cómplice participación"
  },
  {
   "numero": "7",
-  "texto": "Concurso",
+  "texto": "Los casos de concurso ideal o real de contravenciones se resolverán aplicando las reglas del Código Penal",
   "libro": "Libro I — Parte General",
   "explicacion": "Los casos de concurso ideal o real se resuelven aplicando las reglas del Código Penal.",
   "palabras": "concurso"
  },
  {
   "numero": "8",
-  "texto": "Contravención y delito",
+  "texto": "Cuando un hecho cayere bajo la sanción de este Código Contravencional y del Código Penal, será juzgado únicamente por el tribunal que entiende en el delito.\nLa acción contravencional quedará extinguida cualquiera fuera la resolución que recaiga sobre el delito, salvo el caso previsto por el Artículo 326 inciso 3. del Código Procesal Penal.\nEl mismo procedimiento se aplicará cuando exista conexidad entre una contravención y un delito. El Juez Contravencional remitirá informe de lo actuado y la extinción de la causa al tribunal que entienda en el delito.",
   "libro": "Libro I — Parte General",
   "explicacion": "Si un hecho cae bajo el Código Contravencional y el Penal, se juzga solo por el tribunal del delito.",
   "palabras": "delito conexidad"
  },
  {
   "numero": "9",
-  "texto": "Reincidencia",
+  "texto": "En materia contravencional no será aplicable el régimen de reincidencia del Código Penal de la Nación.\nSerá reincidente quien habiendo sido condenado por una contravención cualquiera, fuere nuevamente condenado por un nuevo hecho de la misma especie dentro del término de un (1) año a contar desde la condena.\nTranscurrido este plazo, la condena anterior no se tendrá en cuenta a los fines de esta disposición ni sus consecuencias previstas en otra.\nEn caso de reincidencia podrá implementarse la pena impuesta hasta lo máximo prevista en esta Ley.\nLa Corte de Justicia creará un Registro Provincial de Contraventores.\nLos Jueces que dicten sentencias condenatorias o absolutorias remitirán copias de las mismas una vez que se encuentren firmes al encargado de ese registro.",
   "libro": "Libro I — Parte General",
   "explicacion": "El condenado por sentencia firme que comete una nueva contravención que afecta el mismo bien jurídico dentro del año, es declarado reincidente y la sanción puede agravarse en un tercio.",
   "palabras": "reincidencia reincidente"
  },
  {
   "numero": "10",
-  "texto": "Fines de la pena",
+  "texto": "La pena en el proceso contravencional tendrá las mismas finalidades de prevención general y especial que la que se impone en el proceso penal.",
   "libro": "Libro I — Parte General",
   "explicacion": "La pena en el proceso contravencional tiene las mismas finalidades de prevención general y especial que en el proceso penal.",
   "palabras": "fines pena"
  },
  {
   "numero": "11",
-  "texto": "Pena natural",
+  "texto": "No se aplicará pena a quien como consecuencia de la contravención sufra daños de gravedad en su persona o sus bienes.",
   "libro": "Libro I — Parte General",
   "explicacion": "No se aplica pena a quien como consecuencia de la contravención sufra daños de gravedad en su persona o bienes.",
   "palabras": "pena natural daños"
  },
  {
   "numero": "12",
-  "texto": "Eximición de Pena",
+  "texto": "Si el imputado de una contravención no hubiera sufrido una condena contravencional durante el año anterior a la comisión de aquella, podrá ser eximido de pena cuando de las circunstancias especiales del caso resultare evidente la levedad del daño o peligro causado, en relación con el previsto en el artículo de que se trate y lo excusable de los motivos determinantes de la acción.",
   "libro": "Libro I — Parte General",
   "explicacion": "Si el imputado no tuvo condena contravencional en el año anterior, puede ser eximido de pena cuando la levedad del daño o peligro causado sea evidente.",
   "palabras": "eximición pena"
  },
  {
   "numero": "13",
-  "texto": "Libertad condicional",
+  "texto": "No se aplicará en materia contravencional las disposiciones sobre libertad condicional que contiene el Código Penal.",
   "libro": "Libro I — Parte General",
   "explicacion": "No se aplican en materia contravencional las disposiciones sobre libertad condicional del Código Penal.",
   "palabras": "libertad condicional"
  },
  {
   "numero": "14",
-  "texto": "Enfermedad del contraventor",
+  "texto": "Si el contraventor padece, mientras dure su detención, o arresto, alguna enfermedad que requiera atención médica, será derivado al establecimiento asistencial que se considere adecuado para su tratamiento.-",
   "libro": "Libro I — Parte General",
   "explicacion": "Si el contraventor padece una enfermedad que requiera atención médica durante su detención, es derivado al establecimiento asistencial adecuado.",
   "palabras": "enfermedad contraventor"
  },
  {
   "numero": "15",
-  "texto": "Penas principales y accesorias",
+  "texto": "Serán penas contravencionales principales: La multa, el arresto y sus sustitutos. Serán accesorias: la inhabilitación, el comiso y la clausura.",
   "libro": "Libro I — Parte General",
   "explicacion": "Son penas principales: multa, arresto y sus sustitutos. Son accesorias: inhabilitación, comiso y clausura.",
   "palabras": "penas principales accesorias multa arresto inhabilitación comiso clausura"
  },
  {
   "numero": "16",
-  "texto": "Penas sustitutas",
+  "texto": "Son penas sustitutas del arresto:\na) El arresto domiciliario y/o arresto de fin de semana.\nb) La multa.\nc) El servicio comunitario en tiempo libre.\nd) Prohibición para acudir a determinados lugares.\ne) Tratamiento médico obligatorio.\nf) Instrucciones especiales.",
   "libro": "Libro I — Parte General",
   "explicacion": "Son sustitutas del arresto: arresto domiciliario, arresto de fin de semana, multa, servicio comunitario, prohibición de concurrir a lugares, tratamiento médico obligatorio e instrucciones especiales.",
   "palabras": "penas sustitutas arresto domiciliario fin de semana multa servicio comunitario tratamiento"
  },
  {
   "numero": "17",
-  "texto": "El arresto efectivo sólo será impuesto cuando se hubiere agotado el empleo de otras alternativas",
+  "texto": "El arresto efectivo sólo será impuesto cuando se hubiere agotado el empleo del sustituto aplicado o éste se demuestre ineficaz.\nLa resolución que lo disponga será motivada, bajo sanción de nulidad.\nEl arresto efectivo tendrá como máximo treinta (30) días y no se aplica a menores de 18 (dieciocho) años.",
   "libro": "Libro I — Parte General",
   "explicacion": "El arresto efectivo solo se impone cuando se agotaron los sustitutos o estos resultaron ineficaces. Máximo 30 días y no se aplica a menores de 18.",
   "palabras": "arresto efectivo sustitutos"
  },
  {
   "numero": "18",
-  "texto": "No se aplicarán penas a los menores de dieciséis (16) años",
+  "texto": "No se aplicarán penas a los menores de dieciséis (16) años. La instrucción se limitará a registrar el hecho, previo notificar al mismo y a los padres y/o responsables de las actuaciones y cargos.\nEn caso de reiteración el Juez Contravencional podrá disponer la concurrencia del menor a las oficinas del Servicio Asistencial del Poder Judicial, sin perjuicio de lo previsto en el Artículo 163.",
   "libro": "Libro I — Parte General",
   "explicacion": "Los menores de 16 años no pueden recibir penas contravencionales.",
   "palabras": "menores edad"
  },
  {
   "numero": "19",
-  "texto": "El arresto deberá cumplirse en establecimientos especiales y en lugar distinto al de los procesados o penados por delitos",
+  "texto": "El arresto deberá cumplirse en establecimientos especiales y en lugar diferente al de los detenidos por delitos.\nToda persona que se encuentre cumpliendo la pena de arresto efectiva, podrá ser ocupada en tareas comunitarias, siempre que preste consentimiento.",
   "libro": "Libro I — Parte General",
   "explicacion": "El arresto se cumple en establecimientos especiales y en lugar distinto al de los procesados o penados por delitos.",
   "palabras": "arresto establecimientos"
  },
  {
   "numero": "20",
-  "texto": "Si el contraventor fuera ebrio consuetudinario o drogadependiente, deberá disponerse tratamiento",
+  "texto": "Si el contraventor fuera ebrio consuetudinario o drogadependiente, deberá cumplir el arresto en establecimientos adecuados.\nLa condena o pena de arresto podrá dejarse en suspenso cuando el contraventor no hubiere sufrido otra condena contravencional durante el año anterior a la comisión de la contravención y la ejecución efectiva de la pena fuere manifiestamente innecesaria.\nEn tal caso, si el contraventor no cometiere una nueva contravención en el curso de los seis (6) meses siguientes a la condena, ésta se tendrá por cumplida. Si por el contrario, el contraventor cometiese una nueva contravención dentro de dicho lapso, deberá cumplir efectivamente la condena pronunciada en suspenso además de la que le corresponda por la nueva contravención cometida.",
   "libro": "Libro I — Parte General",
   "explicacion": "Si el contraventor es ebrio consuetudinario o drogadependiente, se dispone tratamiento.",
   "palabras": "ebrio drogadependiente tratamiento"
  },
  {
   "numero": "21",
-  "texto": "El Juez podrá ordenar el arresto en el domicilio del condenado",
+  "texto": "El Juez podrá ordenar el arresto en el domicilio del condenado cuando:\na) No haya lugar en los establecimientos adecuados.\nb) El contraventor sea mayor de sesenta (60) años.\nc) El contraventor tenga una enfermedad no tratable adecuadamente en el establecimiento respectivo, o fuere minusválido o valetudinario.\nd) Se trate de una mujer en estado de gravidez o en los seis (6) meses posteriores al alumbramiento.\ne) Otras circunstancias que aconsejen disponer esta forma de cumplimiento.",
   "libro": "Libro I — Parte General",
   "explicacion": "El juez puede ordenar arresto domiciliario si no hay lugar en establecimientos, si el contraventor es mayor de 60 años, tiene enfermedad, es minusválido o mujer embarazada.",
   "palabras": "arresto domiciliario"
  },
  {
   "numero": "22",
-  "texto": "El arresto domiciliario obliga al contraventor a permanecer en su domicilio",
+  "texto": "El arresto domiciliario obliga al contraventor a permanecer en su domicilio durante el tiempo de la pena. Sólo podrá ausentarse previa autorización de la autoridad competente.",
   "libro": "Libro I — Parte General",
   "explicacion": "El arresto domiciliario obliga a permanecer en el domicilio durante el tiempo de la pena, con autorización para ausentarse.",
   "palabras": "arresto domiciliario permanencia"
  },
  {
   "numero": "23",
-  "texto": "El arresto de fin de semana",
+  "texto": "Si el arresto aplicado no fuera superior a los diez (10) días, podrá cumplirse los fines de semana, días feriados y no laborables. En tal caso, si el contraventor no se presenta a cumplir el arresto el día que corresponda, sin causa justificada, la autoridad competente dispondrá su inmediato alojamiento en el establecimiento correspondiente por tantos días como faltaren cumplir.",
   "libro": "Libro I — Parte General",
   "explicacion": "Si el arresto no supera los 10 días, puede cumplirse los fines de semana y feriados.",
   "palabras": "arresto fin de semana"
  },
  {
   "numero": "24",
-  "texto": "La multa es una suma de dinero que se establecerá en \"días de multa\"",
+  "texto": "La multa es una suma de dinero que se establecerá en \"días de multa\". La autoridad competente fijará el importe de acuerdo a la importancia del hecho. En ningún caso, el importe podrá exceder la mitad de los ingresos medios diarios del condenado.\nUn día de arresto será conmutable con Pesos diez ($ 10) de multa.",
   "libro": "Libro I — Parte General",
   "explicacion": "La multa se establece en 'días de multa'. El valor del día multa equivale a 10 litros de nafta de mayor valor. Un día de arresto es conmutable con un día de multa.",
   "palabras": "multa días"
  },
  {
   "numero": "25",
-  "texto": "La autoridad competente podrá, atendiendo a las condiciones y situación económica, fraccionar el pago de la multa",
+  "texto": "La autoridad competente podrá, atendiendo a las condiciones y situación personal y familiar del infractor, admitir el pago en cuotas, en un plazo que no excederá de seis (6) meses.\nSi el condenado no cumpliere con la multa en el término fijado en la sentencia, aquélla se convertirá conforme lo dispone el Artículo 36.",
   "libro": "Libro I — Parte General",
   "explicacion": "La autoridad puede admitir el pago en cuotas en un plazo que no exceda los 6 meses.",
   "palabras": "multa cuotas fraccionar"
  },
  {
   "numero": "26",
-  "texto": "El importe proveniente de las multas se depositará en cuenta reinvertible",
+  "texto": "El importe proveniente de las multas se depositará en cuenta reinvertible y se destinará a la mejora de los servicios de la justicia contravencional y la Policía de la Provincia, en las proporciones que establezca la reglamentación.",
   "libro": "Libro I — Parte General",
   "explicacion": "Las multas, beneficios económicos y bienes decomisados se destinan al mejoramiento del servicio de seguridad y acciones de prevención.",
   "palabras": "multas destino seguridad"
  },
  {
   "numero": "27",
-  "texto": "El servicio comunitario en tiempo libre obliga al contraventor a prestar su trabajo en favor de la comunidad",
+  "texto": "El servicio comunitario en tiempo libre obliga al contraventor a prestar su actividad para la construcción, ampliación, conservación, mejoramiento y funcionamiento de establecimientos asistenciales y de enseñanza, parques, paseos, instituciones de bien público, obras, acciones y servicios de beneficio común.\nEl servicio se establecerá conforme a la capacidad física e intelectual del contraventor y se efectuará en forma gratuita.",
   "libro": "Libro I — Parte General",
   "explicacion": "El servicio comunitario obliga a prestar actividad para construcción, conservación y mejoramiento de establecimientos asistenciales, de enseñanza, parques, etc.",
   "palabras": "servicio comunitario trabajo"
  },
  {
   "numero": "28",
-  "texto": "Se considerará un día de servicio la prestación de cuatro (4) horas de trabajo comunitario",
+  "texto": "Se considerará un día de servicio la prestación de cuatro (4) horas, realizadas en los horarios y lugares que se determinen, fuera de los días y horarios de trabajo del infractor.\nEl servicio obligatorio se prestará en lugares públicos, cuidándose de preservar la dignidad del contraventor.",
   "libro": "Libro I — Parte General",
   "explicacion": "Un día de servicio equivale a 4 horas de trabajo comunitario, fuera del horario laboral del infractor.",
   "palabras": "servicio comunitario horas"
  },
  {
   "numero": "29",
-  "texto": "La autoridad competente podrá disponer que el condenado se abstenga de concurrir a determinados lugares",
+  "texto": "La autoridad competente podrá disponer que el condenado se abstenga de concurrir a determinados lugares, cuando existan motivos para afirmar que la asistencia a los mismos lo ponga en peligro de cometer una nueva contravención.",
   "libro": "Libro I — Parte General",
   "explicacion": "La autoridad puede prohibir al condenado concurrir a determinados lugares.",
   "palabras": "prohibición lugares"
  },
  {
   "numero": "30",
-  "texto": "Si el contraventor padece en el momento del hecho alguna enfermedad mental",
+  "texto": "Si el contraventor padece en el momento del hecho alguna enfermedad que lo hubiera inducido a cometerlo, podrá disponerse su tratamiento médico obligatorio y gratuito en un establecimiento adecuado y por el término que los profesionales intervinientes aconsejen.",
   "libro": "Libro I — Parte General",
   "explicacion": "Si el contraventor padece enfermedad mental en el momento del hecho, se aplican las reglas de inimputabilidad.",
   "palabras": "enfermedad mental inimputabilidad"
  },
  {
   "numero": "31",
-  "texto": "Las instrucciones especiales consisten en el sometimiento del contraventor a un programa de conducta",
+  "texto": "Las instrucciones especiales consisten en el sometimiento del contraventor a un plan de conducta establecido por el Juez.\nPueden consistir, entre otras, en asistir a un curso determinado, emprender un tratamiento psicológico o médico siempre que fuere aceptado por el contraventor.\nLa instrucción especial a que fuere sometido el contraventor debe tener relación con la contravención que hubiere dado motivo a la pena.\nEl Juez no puede impartir instrucciones cuyo cumplimiento sea vejatorio para el contraventor, que afecten sus convicciones, su privacidad, o sean discriminatorias.",
   "libro": "Libro I — Parte General",
   "explicacion": "Las instrucciones especiales consisten en someter al contraventor a un programa de conducta.",
   "palabras": "instrucciones especiales programa conducta"
  },
  {
   "numero": "32",
-  "texto": "La inhabilitación consiste en la suspensión para el desempeño de determinada actividad, cargo, profesión u oficio",
+  "texto": "La inhabilitación consiste en la suspensión para el desempeño de determinada actividad, relacionada con la infracción y fundada en el peligro de la reiteración.\nEl tiempo de la inhabilitación no podrá superar el plazo de tres (3) meses.",
   "libro": "Libro I — Parte General",
   "explicacion": "La inhabilitación suspende el desempeño de determinada actividad, cargo, profesión u oficio.",
   "palabras": "inhabilitación suspensión"
  },
  {
   "numero": "33",
-  "texto": "En la condena contravencional el comiso se ordenará sólo cuando los objetos, instrumentos o efectos sean peligrosos",
+  "texto": "En la condena contravencional el comiso se ordenará sólo cuando los objetos, atendida su naturaleza y circunstancias, sean peligrosos para la comunidad o exista el peligro de su uso para la realización de otros hechos antijurídicos.-",
   "libro": "Libro I — Parte General",
   "explicacion": "El comiso se ordena solo cuando los objetos, instrumentos o efectos sean peligrosos.",
   "palabras": "comiso objetos peligrosos"
  },
  {
   "numero": "34",
-  "texto": "Tratándose de cosas que por su naturaleza sean útiles a organismos estatales, éstas les serán entregadas",
+  "texto": "Tratándose de cosas que por su naturaleza sean útiles a organismos estatales o instituciones de bien público se destinarán a los mismos. En caso contrario se procederá a su venta en subasta pública, de acuerdo a lo que al respecto prescribe la Ley de Secuestros Judiciales y su reglamentación.\nSi las cosas estuvieran fuera del comercio y no pudieran utilizarse por el Estado o instituciones de bien público, se procederá a su destrucción, labrándose Acta",
   "libro": "Libro I — Parte General",
   "explicacion": "Las cosas útiles a organismos estatales se les entregan.",
   "palabras": "cosas organismos estatales"
  },
  {
   "numero": "35",
-  "texto": "Cuando la contravención se comete con motivo de la explotación de un local, establecimiento o negocio",
+  "texto": "Cuando la contravención se comete con motivo de la explotación de un local, establecimiento o negocio puede ordenarse la clausura del mismo, la que no podrá exceder de treinta (30) días.\nEl límite no regirá cuando por expresa disposición legal, esté prevista clausura por tiempo mayor o definitiva.",
   "libro": "Libro I — Parte General",
   "explicacion": "Cuando la contravención se comete con motivo de la explotación de un local, establecimiento o negocio, se aplica clausura.",
   "palabras": "local establecimiento negocio clausura"
  },
  {
   "numero": "36",
-  "texto": "Cómputo de la pena",
+  "texto": "Un (1) día de arresto se sustituye por un (1) día de arresto domiciliario o dos (2) días de multa o dos (2) días de trabajo comunitario en tiempo libre o una (1) semana de tratamiento médico obligatorio o dos (2) días de prohibición de acudir a determinado lugar o una semana de instrucción obligatoria.",
   "libro": "Libro I — Parte General",
   "explicacion": "El cómputo de la pena se rige por las reglas del Código Penal.",
   "palabras": "cómputo pena"
  },
  {
   "numero": "37",
-  "texto": "Quebramiento de la pena",
+  "texto": "El quebrantamiento o incumplimiento de una pena dará lugar a una audiencia en la que el contraventor expondrá sus razones, luego de la cual se resolverá si continuará cumpliendo esa pena o si la convertirá en otro sustituto o bien si el arresto se cumple en forma efectiva. Para la conversión de una pena sustituta del arresto en otra se aplicará lo dispuesto en el artículo precedente en la parte que no se hubiese cumplido.\nA los fines de lo previsto en este artículo, si al realizarse la conversión sobrase una fracción, ésta se equiparará a un (1) día de arresto, si fuese de tres (3) o más días para las penas que se establecen por semanas, o de un (1) día para las penas que se convierten a razón de dos (2) días por uno (1) de arresto.",
   "libro": "Libro I — Parte General",
   "explicacion": "El quebrantamiento de la pena se rige por las reglas del Código Penal.",
   "palabras": "quebramiento pena"
  },
  {
   "numero": "38",
-  "texto": "Ejecución de la sentencia",
+  "texto": "El contraventor está sometido al control del Juez Contravencional competente respecto a la ejecución de la pena. Este deberá instruirlo para que comparezca periódicamente a darle cuenta de su cumplimiento y tomar las medidas que sean necesarias para supervisar la conducta del infractor.",
   "libro": "Libro I — Parte General",
   "explicacion": "La ejecución de la sentencia se rige por las reglas del Código Procesal Penal.",
   "palabras": "ejecución sentencia"
  },
  {
   "numero": "39",
-  "texto": "Naturaleza de la acción contravencional",
+  "texto": "La acción contravencional será pública.",
   "libro": "Libro I — Parte General",
   "explicacion": "La acción contravencional es pública.",
   "palabras": "acción contravencional pública"
  },
  {
   "numero": "40",
-  "texto": "Extinción de acciones y de penas",
+  "texto": "Las acciones y las penas contravencionales se extinguirán:\na) Por la muerte del infractor.\nb) Por amnistía o indulto.\nc) Por prescripción.",
   "libro": "Libro I — Parte General",
   "explicacion": "Las acciones y penas contravencionales se extinguen por muerte del infractor, amnistía, indulto o prescripción.",
   "palabras": "extinción acciones penas muerte amnistía indulto prescripción"
  },
  {
   "numero": "41",
-  "texto": "Prescripción de acciones y de penas",
+  "texto": "Prescripción de las acciones y penas. La acción contravencional prescribe en un (1) año.\nLa prescripción de la acción se suspende en los casos de contravenciones cometidas en el ejercicio de la función pública, para todos los que hubiesen participado, mientras cualquiera de ellos se encuentre desempeñando un cargo público. También se suspende desde que se concede y mientras dure la suspensión del proceso a prueba.\nEl curso de la prescripción de la acción se interrumpe solamente por:\na) La sentencia condenatoria por otra contravención.\nb) El requerimiento de juicio.\nc) La sentencia condenatoria en el mismo proceso, aunque no se encontrase firme.\nLa prescripción de la acción corre, se suspende o se interrumpe separadamente para cada contravención y para cada uno de sus partícipes, con la excepción prevista en el segundo párrafo de este artículo.\nLa pena prescribe transcurrido un (1) año desde la fecha de la sentencia firme que la impuso.",
   "libro": "Libro I — Parte General",
   "explicacion": "La acción prescribe a los 6 meses desde la comisión. La pena prescribe al año desde la sentencia.",
   "palabras": "prescripción acciones penas"
  },
  {
   "numero": "42",
-  "texto": "Internación de personas",
+  "texto": "En los casos que por incapacidad síquica el presunto contraventor fuera declarado inimputable, la autoridad competente lo pondrá inmediatamente a disposición del Defensor de Menores e Incapaces para que provea lo pertinente.",
   "libro": "Libro I — Parte General",
   "explicacion": "Si por incapacidad síquica el presunto contraventor es declarado inimputable, se lo pone a disposición del Defensor de Menores e Incapaces.",
   "palabras": "internación incapacidad inimputable"
  },
  {
   "numero": "43",
-  "texto": "Arrojar objetos o sustancias capaces de producir lesiones, golpear o maltratar físicamente a otro",
+  "texto": "Será sancionado con arresto de hasta veinte (20) días o multa de hasta veinte (20) días, el que arrojase contra otro u otros, objetos o sustancias capaces de producir lesiones físicas.\nSufrirá la misma sanción el que golpeare o maltratare físicamente a otro u otros.\nSi el hecho se produjere en una reunión pública, o se hiciera contra o desde un vehículo en movimiento, la pena se incrementará en la mitad.\nSi los autores del hecho fueren dos o más, la pena se elevará al doble.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Castiga a quien tira objetos o sustancias que puedan lastimar a otra persona, o a quien golpea o maltrata físicamente a alguien. Si pasa en una reunión pública o desde un vehículo en movimiento, la pena sube a la mitad; si son dos o más agresores, se duplica.",
   "palabras": "golpear pegar agredir agresión maltrato físico lesiones tirar objetos arrojar objetos lastimar"
@@ -309,7 +309,7 @@
  },
  {
   "numero": "45",
-  "texto": "Incitar o provocar públicamente a pelear a otro en la vía pública o sitio expuesto al público",
+  "texto": "Será sancionado con arresto de hasta diez (10) días o multa de hasta diez (10) días, el que públicamente incitare o provocare a pelear a otro en la vía pública o sitio expuesto al público.\nSe aplicará el doble de la sanción indicada anteriormente, a la persona que reclutare o integrare grupos o cuerpos, destinados a apoyar con la violencia, cualquier tipo de actos o movimientos deportivos o sociales.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien incita o provoca públicamente a pelear a otra persona en la calle o en un lugar público. Si alguien recluta o forma parte de grupos organizados para ejercer violencia en eventos deportivos o sociales (como una 'barra brava'), la pena se duplica.",
   "palabras": "pelea pelear provocar pelea incitar pelea violencia barra brava grupo violento"
@@ -330,7 +330,7 @@
  },
  {
   "numero": "46 bis",
-  "texto": "Será sancionado con multa de hasta sesenta (60) días e inhabilitación del local por el mismo tiempo, el propietario, organizador o responsable de locales bailables, de recreación, salas de espectáculos, bares, restaurantes u otros de acceso público, que arbitrariamente impida el acceso o permanencia en los mismos a personas por las razones del artículo 45 bis.",
+  "texto": "Será sancionado con multa de hasta sesenta (60) días, e inhabilitación del local por el mismo tiempo, el propietario, organizador o responsable de locales bailables, de recreación, salas de espectáculos, bares, restaurantes u otros de acceso público, en el que arbitrariamente se impida el acceso o la permanencia en el lugar a una persona por motivos tales como raza, religión, nacionalidad, ideología, opinión política o gremial, sexo, orientación sexual, posición económica, condición social o caracteres físicos.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a los propietarios o responsables de locales que impidan el acceso o permanencia por motivos discriminatorios.",
   "palabras": "discriminación locales acceso inhabilitación"
@@ -344,7 +344,7 @@
  },
  {
   "numero": "48",
-  "texto": "Será sancionado con arresto de hasta treinta (30) días o sus sustitutos, el que fotografiare, filmare, grabare, vigilare o siguiere a otro, contra la voluntad expresa o presunta de éste, salvo que se tratare de actividades legales o en ejercicio legítimo de la libertad de prensa. Tendrá la misma sanción el que utilizare de cualquier modo los registros fotográficos, fílmicos o sonoros así obtenidos.",
+  "texto": "Será sancionado con arresto de hasta treinta (30) días o sus sustitutos, el que fotografiare, filmare, grabare, vigilare o siguiere a otro, contra la voluntad expresa o presunta de éste, salvo que se tratare de actividades legales o en ejercicio legítimo de la libertad de prensa.\nTendrá la misma sanción el que utilizare de cualquier modo los registros fotográficos, fílmicos o sonoros así obtenido.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien fotografía, filma, graba, vigila o sigue a otra persona contra su voluntad, y a quien usa esos registros. Se exceptúa la libertad de prensa.",
   "palabras": "fotografiar filmar grabar vigilar seguir intimidad privacidad"
@@ -372,7 +372,7 @@
  },
  {
   "numero": "52",
-  "texto": "Será sancionado con arresto de hasta treinta (30) días o multa de hasta treinta (30) días y clausura, el que no llevare los registros correspondientes al nombre, apellido, documento de identidad y domicilio de compradores y vendedores y todas las circunstancias relevantes a operaciones que realicen las siguientes personas: a) Dueños, gerentes o encargados de casas de préstamos, empeños o remates. b) Vendedores de cosas antiguas o usadas. c) Comerciantes y joyeros convertidores de alhajas. d) Desarmaderos de vehículos.",
+  "texto": "Será sancionado con arresto de hasta treinta (30) días o multa de hasta treinta (30) días y clausura, el que no lleve los registros correspondientes al nombre, apellido, documento de identidad y domicilio de compradores y vendedores y todas las circunstancias relevantes a operaciones que realicen las siguientes personas:\na) Dueños, gerentes o encargados de casas de préstamos, empeños o remates;\nb) Vendedores de cosas antiguas o usadas;\nc) Comerciantes y joyeros convertidores de alhajas;\nd) Desarmaderos de vehículos.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a los responsables de casas de préstamos, empeños, remates, venta de cosas usadas, joyerías y desarmaderos que no lleven los registros exigidos de compradores y vendedores.",
   "palabras": "registros compradores vendedores préstamos empeños remates joyería desarmadero"
@@ -428,7 +428,7 @@
  },
  {
   "numero": "60",
-  "texto": "Será sancionado con arresto de hasta treinta (30) días o multa de hasta treinta (30) días, siempre que tales conductas no constituyan delitos: a) El que omitiere la colocación de señal a un obstáculo en forma que genere peligro para la circulación. b) El que condujere vehículo en la vía pública sin respetar la senda peatonal o el ciclismo.",
+  "texto": "Será sancionado con arresto de hasta treinta (30) días o multa de hasta treinta (30) días, siempre que tales conductas no constituyan delitos:\na) El que omitiere la colocación de señal a un obstáculo en forma que genere peligro para la circulación de vehículos o peatones, cuando tuviere la obligación de hacerlo.\nb) El que removiere o inutilizare permanente o temporalmente las señales puestas como guías o indicadores en una vía pública o que señalen un peligro.\nc) El que apagare arbitrariamente el alumbrado público y quien abra o cierre ilegítimamente llaves de agua, corriente eléctrica, gas, o boca de incendio, afectando el uso colectivo.\nd) El que injustificadamente no se desplazara por sendas peatonales y/o ciclovías debidamente señalizadas.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien omite señalar un obstáculo que genera peligro para la circulación, o conduce sin respetar la senda peatonal o el ciclismo.",
   "palabras": "conducir vehículo senda peatonal ciclovía bicicleta peatones obstáculo señalización"
@@ -470,7 +470,7 @@
  },
  {
   "numero": "66",
-  "texto": "Será sancionado con arresto desde sesenta (60) hasta ciento veinte (120) días o multa desde sesenta (60) días hasta ciento veinte (120) días, el propietario, poseedor o tenedor de cualquier animal que lo dejare deambular en la vía pública, plazas, rutas y demás lugares públicos, de modo que genere peligro. La sanción se elevará en un tercio cuando se tratare de ganado mayor. La misma sanción se aplicará al propietario, poseedor o tenedor de ganado mayor o menor cuando los animales ingresen a predios vecinos debidamente alambrados o cercados, causen o no daños y sin perjuicio de las acciones civiles o penales que correspondan a los damnificados.",
+  "texto": "Será sancionado con arresto desde sesenta (60) hasta ciento veinte (120) días o multa desde sesenta (60) días hasta ciento veinte (120) días, el propietario, poseedor o tenedor de cualquier animal que lo dejare deambular en la vía pública, plazas, rutas y demás lugares públicos, de modo que genere peligro.\nLa sanción se elevará en un tercio cuando se tratare de ganado mayor.\nLa misma sanción que la prevista en el primer párrafo se aplicará al propietario, poseedor o tenedor de ganado mayor o menor cuando los animales ingresen a predios vecinos debidamente alambrados o cercados, causen o no daños y sin perjuicio de las acciones civiles o penales que correspondan a los damnificados",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Animales sueltos o peligrosos: alcanza a propietarios, poseedores o tenedores cuando el animal deambula en lugares públicos generando peligro o ingresa a predios vecinos cercados, según las condiciones de la norma.",
   "palabras": "animales sueltos animal suelto perro caballo ganado vaca peligro vía pública plaza ruta"
@@ -484,28 +484,28 @@
  },
  {
   "numero": "68",
-  "texto": "Establécese un plazo perentorio de cinco (5) días corridos, a contar de la notificación del secuestro de los animales, para que los propietarios procedan a retirarlos. La notificación se practicará en el domicilio del propietario conforme a las reglas previstas por la ley y, cuando corresponda, mediante edictos.",
+  "texto": "Establécese un plazo perentorio de cinco (5) días corridos, a contar de la notificación del secuestro de los animales, que se hará conocer de inmediato, para que los propietarios procedan a retirarlos. La notificación se practicará en el domicilio del propietario, denunciando en el registro de marcas y señales, al que se consultará. Cuando el animal careciera de éstas, o su dueño fuera desconocido, o no estuviere registrado el domicilio, se citará al interesado por igual término, por medio de edictos que se fijarán en los portales de la Municipalidad del lugar, dependencia policial más cercana y cualquier otro lugar que resultare visible para el público en general.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "El propietario dispone de cinco días corridos desde la notificación del secuestro para retirar el animal, cumpliendo las condiciones legales.",
   "palabras": "retirar animal secuestrado cinco días notificación"
  },
  {
   "numero": "69",
-  "texto": "En las notificaciones establecidas en el artículo anterior, se consignará la obligación de retirar el animal",
+  "texto": "En las notificaciones establecidas en el artículo anterior, se consignará la sanción y la multa a aplicar, el importe diario de los gastos de manutención y la intimación al propietario para que abone los importes resultantes y retire el o los animales, en el plazo estipulado por ley, bajo apercibimiento de decretarse el comiso y procederse a su venta en subasta pública.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "En las notificaciones se consigna la obligación de retirar el animal.",
   "palabras": "notificación retirar animal"
  },
  {
   "numero": "70",
-  "texto": "El propietario que pretenda recobrar animales secuestrados, deberá acreditar su titularidad y pagar los gastos",
+  "texto": "El propietario que pretenda recobrar animales secuestrados, deberá acreditar su propiedad o posesión según las normas que rigen la materia y abonar los gastos de manutención ocasionados.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Para recobrar animales secuestrados se debe acreditar la titularidad y pagar los gastos.",
   "palabras": "recobrar animales acreditar titularidad gastos"
  },
  {
   "numero": "71",
-  "texto": "Vencido el plazo del artículo 68 sin que se hubiere cumplido la sanción, abonado la multa y los gastos de manutención, o retirado los animales dentro de las veinticuatro (24) horas siguientes, se procederá a dictar la resolución pertinente, ordenándose el comiso y la venta en subasta pública de acuerdo con la Ley 7838.",
+  "texto": "Vencido el plazo del artículo 68 sin que se hubiere cumplido la sanción, abonado la multa, los gastos de manutención, retirado los animales dentro de las veinticuatro (24) horas siguientes, se procederá a dictar la resolución pertinente, ordenándose el comiso y la venta en subasta pública de acuerdo a lo dispuesto por la Ley 7838.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Si no se cumple lo previsto dentro de los plazos legales, puede ordenarse el comiso y la venta del animal en subasta pública.",
   "palabras": "comiso animal subasta animal secuestrado"
@@ -554,28 +554,28 @@
  },
  {
   "numero": "75",
-  "texto": "Será sancionado con arresto de hasta veinte (20) días o multa de hasta veinte (20) días: a) El que hiciere uso de toques o señales reservados por la autoridad para las llamadas de alarma, vigilancia o custodia. b) El que solicitare por cualquier medio la concurrencia de la policía, bomberos, la asistencia sanitaria, servicios funerarios o guardias de servicios públicos a sitio donde no fuere necesaria. c) El que no concurra al llamado de auxilio o colaboración de la autoridad correspondiente, en casos de desastres, siniestros de cualquier índole o para el cumplimiento de un deber ciudadano. d) El que llamare al sistema de emergencias coordinadas 911 con objeto de mofa, burla, o broma.",
+  "texto": "Será sancionado con arresto de hasta veinte (20) días o multa de hasta veinte (20) días:\na) El que hiciere uso de toques o señales reservados por la autoridad para las llamadas de alarma, vigilancia o custodia.\nb) El que solicitare por cualquier medio la concurrencia de la policía, bomberos, la asistencia sanitaria, servicios funerarios o guardias de servicios públicos a sitio donde no fuere necesaria.\nc) El que no concurra al llamado de auxilio o colaboración de la autoridad correspondiente, en casos de desastres, siniestros de cualquier índole o para el cumplimiento de un deber ciudadano.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona el uso indebido de señales de alarma, solicitar falsamente servicios de emergencia, no concurrir al llamado de auxilio de la autoridad en desastres, y llamar al 911 como broma o mofa.",
   "palabras": "911 llamada falsa broma mofa burla emergencia alarma auxilio desastre"
  },
  {
   "numero": "76",
-  "texto": "Será sancionado con arresto de hasta veinte (20) días o multa de hasta veinte (20) días el que pusiera en peligro o perturbare la circulación de vehículos pertenecientes a la policía, bomberos y servicios de emergencia sanitaria o la desactivación de explosivos y salvamento.",
+  "texto": "Será sancionado con arresto de hasta veinte (20) días o multa de hasta veinte (20) días el que pusiera en peligro o perturbare la circulación de vehículos pertenecientes a la policía, bomberos y servicios de emergencia sanitaria o la desactivación de explosivos y apuntalamiento de edificios, desatendiendo las indicaciones que demanden prioridad de paso u otras que la autoridad formule en legítimo ejercicio.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien pone en peligro o perturba la circulación de vehículos de policía, bomberos, emergencia sanitaria o desactivación de explosivos.",
   "palabras": "maniobras peligrosas tránsito policía control tránsito emergencia"
  },
  {
   "numero": "77",
-  "texto": "Será sancionado con arresto de hasta veinte (20) días o multa de hasta veinte (20) días, el que: a) instalare en la vía pública puesto de venta sin autorizaciones; b) se instalare en los atrios de templos, o en plazas o paseos públicos sin autorización; c) impida, altere u obstaculice la circulación de personas y vehículos por la vía pública o espacios públicos, o facilite o proporcione, de manera onerosa o gratuita, los medios necesarios para dichas conductas. La sanción se eleva al doble cuando afecten puentes, vías de acceso y vías selectivas del transporte público o sean cometidas por funcionarios públicos. El ejercicio regular de los derechos constitucionales no constituye contravención, con las condiciones previstas por la norma; d) exija retribución por el estacionamiento o cuidado de vehículo en la vía pública sin autorización legal o administrativa.",
+  "texto": "Será sancionado con arresto de hasta veinte (20) días o multa de hasta veinte (20) días, el que:\na) Instalare en la vía pública puesto de venta sin autorizaciones.\nb) Se instalare en los atrios de templos, o en plazas o paseos públicos sin autorización.\nc) Con probada intención de perturbar interrumpiere el desplazamiento de vehículos o transeúntes.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Incluye obstáculos a la circulación, puestos de venta sin autorización y cobros no autorizados por estacionamiento/cuidado de vehículos. El texto fue actualizado por la Ley 8376 (Ley de Convivencia Social).",
   "palabras": "ley 8376 convivencia social obstaculizar circulación cortar calle cortar ruta bloqueo puente acceso transporte público protesta manifestación puesto venta ambulante estacionamiento cuidacoches cobrar estacionamiento"
  },
  {
   "numero": "78",
-  "texto": "Será sancionado con arresto de hasta veinte (20) días o multa de hasta veinte (20) días, el que: a) Sin causa justificada se negare a prestar auxilio o a dar informes, indicaciones o datos a una autoridad que está actuando legalmente. b) Sin causa justificada se negare a dar su nombre, apellido, domicilio, estado civil, profesión u oficio a la autoridad.",
+  "texto": "Será sancionado con arresto de hasta veinte (20) días o multa de hasta veinte (20) días, el que:\na) Sin causa justificada se negare a prestar auxilio o a dar informes, indicaciones o datos a una autoridad que está actuando legalmente.\nb) Injustificadamente desobedezca órdenes legítimas en ejercicio de las funciones de los agentes del orden público o fuere caprichosamente remiso en darle cumplimiento.\nSi diere informes, indicaciones o datos falsos, la pena se incrementará al doble, siempre que el hecho no constituya delito.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien se niega a prestar auxilio, dar informes o datos a la autoridad que actúa legalmente, o a proporcionar su identidad.",
   "palabras": "negarse auxilio informes datos autoridad"
@@ -589,7 +589,7 @@
  },
  {
   "numero": "80",
-  "texto": "Será sancionado con arresto de hasta treinta (30) días o multa de hasta treinta (30) días, el que removiere o alterare el sentido de señales, avisos o carteles que hubiere colocado o mandado a fijar una autoridad pública para ordenar una actividad y el que colocare señales, avisos o carteles que contraríen las disposiciones de la autoridad.",
+  "texto": "Será sancionado con arresto de hasta treinta (30) días o multa de hasta treinta (30) días, el que removiere o alterare el sentido de señales, avisos o carteles que hubiere colocado o mandado a fijar una autoridad pública para ordenar una actividad y el que colocare alguna señal falsa.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien remueve o altera señales, avisos o carteles colocados por la autoridad, o coloca carteles que contradicen las disposiciones oficiales.",
   "palabras": "señales avisos carteles alterar autoridad"
@@ -645,7 +645,7 @@
  },
  {
   "numero": "88",
-  "texto": "En todos los casos donde el menor sea víctima, la autoridad competente deberá dar aviso al organismo de protección",
+  "texto": "En todos los casos donde el menor sea víctima, la autoridad competente deberá efectuar los controles correspondientes para garantizar la efectividad de las medidas que se tomen en su beneficio.\nHará lo propio si el menor es el autor de la contravención.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Cuando un menor es víctima, la autoridad debe dar aviso al organismo de protección.",
   "palabras": "menor víctima protección menor"
@@ -659,7 +659,7 @@
  },
  {
   "numero": "89",
-  "texto": "Será sancionado con arresto de hasta diez (10) días o multa de hasta veinte (20) días, el que arrojare en lugares públicos residuos",
+  "texto": "Será sancionado con arresto de hasta diez (10) días o multa de hasta veinte (20) días, el que arrojare sustancias, basuras o residuos pasibles o no de descomposición en la vía pública, parques, plazas, paseos públicos o lugares para acampar, calles, rutas, caminos vecinales u otros lugares públicos.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien tira residuos en la vía pública en lugares no habilitados para ello, en infracción a las normas de gestión de residuos.",
   "palabras": "basura residuos arrojar basura tirar basura residuos domiciliarios"
@@ -680,14 +680,14 @@
  },
  {
   "numero": "90",
-  "texto": "Será sancionado con arresto de hasta veinte (20) días o multa de hasta cuarenta (40) días, el que practicare poda o tala de árboles ubicados en lugares públicos en forma contraria a las normas de forestación.",
+  "texto": "Será sancionado con arresto de hasta veinte (20) días o multa de hasta cuarenta (40) días, el que practicare poda o tala de árboles ubicados en lugares públicos en forma contraria a las normas de forestación.\nLa sanción indicada en el párrafo anterior se incrementará al doble, si por acción u omisión, destruyere la flora silvestre en su función natural dentro del ecosistema, en lo concerniente a: Aprovechamiento racional, tenencia, tránsito, comercialización, industrialización, importación y exportación de ejemplares.\nLa sanción se elevará al triple, si con ello se produjera depredación o provocare o favoreciere un incendio, cualquiera sea su tipo y motivo, siempre que el hecho no constituya delito.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien practica poda o tala de árboles en lugares públicos contraviniendo las normas de forestación.",
   "palabras": "tala poda árboles arbolado público forestación"
  },
  {
   "numero": "91",
-  "texto": "Será sancionado con arresto de hasta veinte (20) días o multa de hasta cuarenta (40) días, el que cazare, pescare o capturare animales en lugares prohibidos o en épocas de veda, sin la autorización correspondiente.",
+  "texto": "Será sancionado con arresto de hasta veinte (20) días o multa de hasta cuarenta (40) días y comiso de lo secuestrado, el que cazare o pescare sin los permisos correspondientes fuera de temporada, con medios prohibidos por la autoridad administrativa correspondiente.\nLa sanción indicada en el párrafo anterior se incrementará al doble cuando:\na) Capturare, cazare, comercializare o transportare animales de la fauna silvestre que se hallen catalogados como \"protegidos o especialmente protegidos\".\nb) Cazare y/o pescare en zonas declaradas como \"protegidas\".\nc) Cazare, capturare y/o pescare con medios notoriamente perjudiciales para la fauna y/o el medio ambiente.\nd) Cazare animales de la fauna silvestre cuya captura o comercialización estén prohibidas o en cantidades que excedan a las autorizadas para su captura.\nLa sanción se elevará al triple, si con la caza, captura, comercio o transporte de animales de la fauna silvestre e ictícola, se produjere \"depredación\". Si la infracción fuere cometida por personas que representen a instituciones deportivas de caza o pesca, pública o privada, la multa será el equivalente a sesenta (60) días de arresto.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona la caza, pesca o captura de animales en lugares prohibidos o en épocas de veda sin autorización.",
   "palabras": "caza pesca animales veda autorización ecosistema"
@@ -729,91 +729,91 @@
  },
  {
   "numero": "97",
-  "texto": "Sufrirán hasta quince (15) días de arresto o multa de hasta quince (15) días — menores en locales con alcohol",
+  "texto": "Sufrirán hasta quince (15) días de arresto o multa de hasta quince (15) días y comiso:\na) Los dueños, encargados o gerentes de cualquier establecimiento que expendan bebidas alcohólicas a personas en estado de ebriedad.\nb) Los que en el caso del inciso anterior hubieran servido bebidas alcohólicas a menores de dieciocho (18) años de edad. La pena se elevará al doble si se hiciera en la vía pública.\nc) Los dueños, gerentes y encargados de las casas de baile, bares, despachos de bebidas y otros que permitan la entrada de ebrios.\nd) Nota de Redacción (Derogado por Ley 7275)",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a los locales que permiten el ingreso de menores de edad a lugares donde se sirve alcohol, y a los adultos responsables que lo permiten.",
   "palabras": "menores alcohol boliche menores bebidas alcohólicas"
  },
  {
   "numero": "97 bis",
-  "texto": "Queda prohibido el acceso y permanencia de los menores de dieciocho (18) años en locales bailables sin adultos responsables",
+  "texto": "Queda prohibido el acceso y permanencia de los menores de dieciocho (18) años de edad en locales bailables, discotecas, boites y lugares de diversión , cualquiera sea su denominación, cuando en ellos se expendan bebidas alcohólicas, o se cuente con tales bebidas para su consumo, aunque no haya un encargado de su expendio, y aún cuando las bebidas hubiesen sido introducidas por los propios concurrentes.\nLas infracciones a la presente disposición serán sancionadas en la siguiente forma:\na) La primera infracción, con multa de hasta quince (15) días.\nb) La segunda infracción, con multa de hasta treinta (30) días.\nc) La tercera o siguientes infracciones, con multa de hasta noventa (90) días cada infracción.\nIgual sanción tendrán los responsables de locales habilitados para la concurrencia de menores de dieciocho (18) años, si allí se encontrasen bebidas alcohólicas, acumulándose con las siguientes:\n1) La primera infracción, acumula clausura por treinta (30) días.\n2) La segunda infracción, acumula clausura por noventa (90) días.\n3) La tercera infracción, acumula clausura definitiva.\"",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Prohíbe el acceso y la permanencia de menores de 18 años en locales bailables (boliches), salvo que estén acompañados por un adulto responsable, según lo que reglamente la norma.",
   "palabras": "menores boliche discoteca local bailable alcohol"
  },
  {
   "numero": "98",
-  "texto": "A los fines de esta Ley, se considera \"bebidas alcohólicas\" cualquier líquido con más de 0,5% de alcohol",
+  "texto": "A los fines de esta Ley, se considera \"bebidas alcohólicas\" cualquier líquido que, sea por fermentación, destilación u otro procedimiento, contenga más del dos por ciento (2%) de alcohol en su composición.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Define legalmente qué se considera 'bebida alcohólica': cualquier líquido con más de 0,5% de alcohol en su composición.",
   "palabras": "alcohol bebida alcohólica porcentaje alcohol"
  },
  {
   "numero": "99",
-  "texto": "Las penas de las contravenciones de los Artículos 97 y 98, se elevarán al doble en caso de reincidencia",
+  "texto": "Las penas de las contravenciones de los Artículos 97 y 98, se elevarán al triple si el hecho se produjere dentro o en las inmediaciones de un establecimiento educativo o lugar de asistencia habitual de menores.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Las penas de los artículos 97 y 98 se elevan al doble en caso de reincidencia.",
   "palabras": "reincidencia alcohol"
  },
  {
   "numero": "100",
-  "texto": "La venta, provisión o suministro de bebidas alcohólicas, para su consumo en la vía pública, queda prohibida",
+  "texto": "La venta, provisión o suministro de bebidas alcohólicas, para su consumo en el lugar de su expendio, sólo podrá realizarse en negocios o establecimientos expresamente autorizados por Jefatura de Policía.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Prohíbe la venta, provisión o suministro de bebidas alcohólicas para consumo en la vía pública.",
   "palabras": "alcohol vía pública venta alcohol calle"
  },
  {
   "numero": "101",
-  "texto": "Queda prohibido en todo el territorio de la Provincia la venta, suministro o entrega de bebidas alcohólicas a menores de 18 años",
+  "texto": "Queda prohibido en todo el territorio de la Provincia la venta, suministro o provisión de bebidas alcohólicas para su consumo en el lugar:\nEn kioskos, despensas y almacenes en general, y en especial, en proveedoras de establecimientos o negocios comerciales, industriales, agrícolas, ganaderos, mineros, forestales, zafra y en hospitales y establecimientos educacionales.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Prohíbe en toda la provincia vender, dar o entregar bebidas alcohólicas a menores de 18 años.",
   "palabras": "vender alcohol menor dar alcohol menor entregar alcohol menor"
  },
  {
   "numero": "102",
-  "texto": "Queda prohibida en toda la Provincia, la venta, suministro o provisión de bebidas alcohólicas en determinados horarios",
+  "texto": "Queda prohibida en toda la Provincia, la venta, suministro o provisión de bebidas alcohólicas por expendedores ambulantes.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Prohíbe la venta, suministro o provisión de bebidas alcohólicas en determinados horarios.",
   "palabras": "horario venta alcohol bebidas alcohólicas"
  },
  {
   "numero": "103",
-  "texto": "Queda prohibido el consumo de bebidas alcohólicas en lugares públicos, de acceso público o de concentración masiva",
+  "texto": "Queda prohibido el consumo de bebidas alcohólicas en lugares públicos, de acceso público o de concentración masiva, salvo en los establecimientos autorizados y bajo las condiciones establecidas por esta Ley.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Prohíbe tomar alcohol en la vía pública, en lugares de acceso público o en eventos con concentración de gente, salvo en locales habilitados para eso (como bares o restaurantes) y bajo las condiciones que marca la ley.",
   "palabras": "tomar alcohol vía pública beber alcohol calle lugar público"
  },
  {
   "numero": "104",
-  "texto": "Toda infracción a los artículos del presente título, salvo disposición en contrario, será sancionada con multa",
+  "texto": "Toda infracción a los artículos del presente título, salvo disposición en especial, serán reprimidos en la siguiente forma:\na) La primera infracción con multa equivalente a diez (10) días de arresto.\nb) La segunda infracción con multa equivalente a quince (15) días de arresto y clausura del local por el término de diez (10) días.\nc) La tercera infracción con multa equivalente a veinte (20) días de arresto y clausura definitiva del local.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Toda infracción a los artículos de este título, salvo disposición en contrario, se sanciona con multa.",
   "palabras": "multa infracción"
  },
  {
   "numero": "105",
-  "texto": "Todo propietario o titular de negocio autorizado para la venta, suministro o expendio de bebidas alcohólicas debe exhibir cartel",
+  "texto": "Todo propietario o titular de negocio autorizado para la venta, suministro o provisión de bebidas alcohólicas, es agente delegado para vigilar el cumplimiento de esta Ley. Le corresponde en consecuencia, velar por su fiel observancia, respondiendo por cualquier infracción que se cometiere en su negocio, aunque ella se hubiere producido por hecho u omisiones de sus dependientes o empleados, como asimismo tiene la obligación de exhibir el certificado que acredite haber sido facultado por la autoridad policial.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Todo propietario o titular de negocio autorizado para vender alcohol debe exhibir un cartel con la prohibición de venta a menores.",
   "palabras": "cartel alcohol menores"
  },
  {
   "numero": "106",
-  "texto": "Los clubes sociales o deportivos, sociedades mutualistas e instituciones de bien público, quedan comprendidos",
+  "texto": "Los clubes sociales o deportivos, sociedades mutualistas e instituciones de bien público y en general, los entes con personería jurídica que estuvieren autorizados para el expendio de bebidas alcohólicas para el consumo en su sede o instalaciones, serán responsables del cumplimiento de la presente Ley en la persona de quien ejerza su presidencia. Si los entes mencionados tuvieren el despacho de bebidas alcohólicas a cargo de concesionarios, éstos serán responsables directos de las infracciones que se cometieren.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Los clubes sociales o deportivos, sociedades mutualistas e instituciones de bien público quedan comprendidos en las disposiciones sobre alcohol.",
   "palabras": "clubes alcohol"
  },
  {
   "numero": "106 bis",
-  "texto": "Las personas físicas o jurídicas, y entidades de cualquier naturaleza, que organicen eventos con venta de alcohol",
+  "texto": "Las personas físicas o jurídicas, y entidades de cualquier naturaleza, que tengan el dominio o uso de locales o espacios aptos para reuniones y los den en locación o los cedan, a título oneroso o gratuito, para la realización de fiestas o reuniones de cualquier tipo, serán responsables del cumplimiento de las disposiciones previstas en el presente Código y en la Ley 24.788; y pasibles de las sanciones allí fijadas, siendo, al respecto, de ningún valor las reglamentaciones que tuvieren la entidad cedente o las convenciones en contrario que pudieran haberse estipulado con la persona o personas a quien se cedió el uso del local.\nA los fines precedentemente señalados, será obligación ineludible del propietario del local disponer de personal idóneo y suficiente para controlar tanto el ingreso al local, el consumo de bebidas, como así también garantizar el mantenimiento de la seguridad y el orden del local. La responsabilidad de los propietarios de los locales no queda excluida por la contratación de seguridad adicional.\nEn todos los casos los locales o espacios a que se refiere el presente artículo deberán contar con el Certificado de Mínima Seguridad Contra Incendio vigente, expedido por la División Bomberos de la Policía de Salta, debiendo para ello cumplimentar con las exigencias expresamente establecidas en la Resolución Nº 102/05 de la Secretaria de la Gobernación de Seguridad o la que la reemplace en el futuro.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Las personas físicas o jurídicas y entidades que organicen eventos con venta de alcohol quedan comprendidas.",
   "palabras": "eventos alcohol"
  },
  {
   "numero": "107",
-  "texto": "Todos los negocios o establecimientos que expendan bebidas alcohólicas al público deberán exhibir en lugar visible",
+  "texto": "Todos los negocios o establecimientos que expendan bebidas alcohólicas al público podrán estar sujetos al control del personal policial y sus titulares o empleados deberán prestar la colaboración que se les requiera cuando se trate de efectuar un control para el cumplimiento de las disposiciones de las infracciones que se cometieren.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Todos los negocios que expendan bebidas alcohólicas deberán exhibir en lugar visible la prohibición de venta a menores.",
   "palabras": "cartel alcohol visible"
@@ -827,21 +827,21 @@
  },
  {
   "numero": "109",
-  "texto": "Cuando se tratare de conductores de vehículos de transporte de pasajeros que incurran en las contravenciones de este título",
+  "texto": "Cuando se tratare de conductores de vehículos de transporte de pasajeros que fueren sorprendidos conduciendo, aún por primera vez, en estado de euforia, ebriedad o supere este nivel, se los penará con arresto de hasta treinta (30) días o multa equivalente e inhabilitación para conducir vehículos de transporte de pasajeros, de carga o particulares, por el término de un (1) mes a seis (6) meses, la que se duplicará en caso de reincidencia, procediéndose a notificar a todas las dependencias policiales y municipales de la Provincia.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Cuando se trate de conductores de transporte de pasajeros que incurran en las contravenciones de este título, se aplican las penas correspondientes.",
   "palabras": "conductores transporte pasajeros"
  },
  {
   "numero": "110",
-  "texto": "Toda persona que fuere sorprendida conduciendo vehículos, estando en estado de ebriedad",
+  "texto": "Toda persona que fuere sorprendida conduciendo vehículos, estando inhabilitada para ello por aplicación de los artículos 108 y 109, aun cuando no se encontrare en estado de ebriedad, será reprimida con diez (10) a veinte (20) días de arresto, no redimible con multa.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien es sorprendido manejando un vehículo en estado de ebriedad.",
   "palabras": "alcoholemia manejar borracho conducir ebrio alcohol al volante"
  },
  {
   "numero": "111",
-  "texto": "Sufrirán hasta treinta (30) días de arresto o sus sustitutos, comiso y decomiso — juegos de azar",
+  "texto": "Sufrirán hasta treinta (30) días de arresto o sus sustitutos, comiso y clausura:\na) Los que fueran sorprendidos jugando juegos de azar o vendiendo loterías o juegos no autorizados, en sitios o lugares públicos, o en casas particulares, donde se juegue por dinero, fichas u otros signos que representen valores materiales.\nb) Los propietarios, gerentes o encargados de las casas que en el caso del inciso anterior dieran lugar o permitiesen la infracción referida.\nc) Los que tuvieran en su poder boletas o anotaciones de juegos prohibidos o billetes de loterías no autorizados.\nd) Los que fomenten juegos por dinero, fichas u otros signos que representen valores materiales, prohibidos o no autorizados.\ne) Los que participen en los juegos a que se refiere el inciso \"c\" del presente artículo.\nA las personas comprendidas en los incisos b), c) y d) de este artículo, se les elevará al doble, cuando hicieren de ello su medio de vida.\nf) Los propietarios, gerentes o encargados de las casas de juegos de azar dentro de cuyos locales se encuentren instalados cajeros automáticos o cualquier otro medio hábil para extraer dinero, como así también los responsables de la instalación de tales mecanismos de extracción de moneda dentro de las salas.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien organiza o participa en juegos de azar no autorizados, con arresto o sustitutos, comiso y decomiso.",
   "palabras": "juego azar apuestas casino juego clandestino"
@@ -862,14 +862,14 @@
  },
  {
   "numero": "114",
-  "texto": "Serán sancionados con arresto de hasta quince (15) días, conmutables con multa equivalente, las personas que ofrecieren o incitaren en la vía pública a practicar actos sexuales, por dinero o cualquier otra retribución.",
+  "texto": "Serán sancionados con arresto de hasta quince (15) días, conmutables con multa equivalente, las personas que ofrecieren o incitaren en la vía pública a practicar actos sexuales, por dinero o cualquier otra retribución que ofreciere.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quienes ofrecen o incitan en la vía pública a practicar actos sexuales por dinero o retribución.",
   "palabras": "prostitución oferta sexual vía pública actos sexuales retribución"
  },
  {
   "numero": "115",
-  "texto": "Serán sancionados con arresto de hasta veinte (20) días o multa equivalente",
+  "texto": "Serán sancionados con arresto de hasta veinte (20) días o multa equivalente, las personas, que en la vía pública, ofrecieren o incitaren a las personas a practicar actos sexuales, por dinero o cualquier otra retribución, molestando o provocando escándalo.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona el acoso callejero: intimidación u hostigamiento con insinuaciones de contenido sexual en espacios públicos. Incorporado por la Ley 8277.",
   "palabras": "acoso callejero acoso sexual conducta sexual espacio público Ley 8277 ley 8277 connotación sexual"
@@ -939,7 +939,7 @@
  },
  {
   "numero": "125",
-  "texto": "Se procederá asimismo a la clausura del local cuando se infringiere lo dispuesto en el artículo anterior",
+  "texto": "Se procederá asimismo a la clausura del local cuando se infringiere lo previsto en el artículo anterior.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Se procede a la clausura del local cuando se infringe lo dispuesto en el artículo anterior.",
   "palabras": "clausura local rifas lotería"
@@ -953,21 +953,21 @@
  },
  {
   "numero": "127",
-  "texto": "Son responsables de las infracciones citadas los protagonistas, los organizadores y los propietarios del local",
+  "texto": "Son responsables de las infracciones citadas los protagonistas, los propietarios, gerentes o encargados de los mismos.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Son responsables de las infracciones los protagonistas, los organizadores y los propietarios del local.",
   "palabras": "organizador espectáculo dueño local responsable"
  },
  {
   "numero": "128",
-  "texto": "Son requisitos previos para conceder la autorización policial para espectáculos públicos los siguientes",
+  "texto": "Son requisitos previos para conceder la autorización policial los siguientes:\na) El permiso municipal correspondiente.\nb) Encontrarse autorizado para expender bebidas alcohólicas al copeo.\nc) Que el solicitante no registre antecedentes judiciales o policiales, considerados desfavorables para ejercer la actividad.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Son requisitos previos para conceder la autorización policial para espectáculos públicos.",
   "palabras": "permiso policial espectáculo autorización evento"
  },
  {
   "numero": "129",
-  "texto": "Serán reprimidos con arresto de hasta sesenta (60) días o sus sustitutas y decomiso: 1) quienes, en la vía pública o en el interior de sus domicilios, por medio de explosivos pusieren en peligro la integridad física o bienes de terceros, siempre que el hecho no constituya delito; 2) los dueños, gerentes o encargados de armerías o comercios de elementos de pirotecnia que vendieren pólvora, cohetes u otros elementos de pirotecnia o sustancias explosivas a menores de dieciocho (18) años; 3) quienes usaren, tuvieren, comercializaren, manipularen, fabricaren, acopiaren, exhibieren o expendieren, en forma mayorista o minorista, a título oneroso o gratuito, elementos de pirotecnia con efectos audibles o sonoros, siempre que el hecho no constituya delito; 4) quienes, aun contando con autorización para comercializar, vendieran elementos de pirotecnia no autorizados; 5) quienes ocuparen a menores de dieciocho (18) años o a personas no habilitadas para el manejo de explosivos para la venta de elementos de pirotecnia; 6) quienes, estando autorizados para la venta de pirotecnia, realizaren modificaciones o transgresiones a las medidas de seguridad y condiciones de venta autorizada, salvo que el hecho constituya delito; 7) quienes hicieren uso de armas de fuego cuando ello no llegare a constituir delito, conforme al régimen nacional aplicable.",
+  "texto": "Serán reprimidos con arresto de hasta veinte (20) días o sus sustitutas y comiso: a) Los que en la vía pública o en el interior de sus domicilios, por medio de explosivos pusieren en peligro la integridad física o bienes de terceros, siempre que el hecho no constituya delito. b) Los dueños, gerentes, o encargados de armerías o comercios de elementos de pirotecnia, que vendieren pólvora, cohetes u otros elementos de pirotecnia, o sustancias explosivas, a menores de dieciocho (18) años. c) Los que estando o no autorizados por la autoridad competente fabriquen, comercialicen, utilicen, manipulen, acopien, transporten o exhiban elementos de pirotecnia sin observar las normas vigentes en la materia, siempre que el hecho no constituya delito. d) Los que aún contando con autorización para comercializar, vendieran elementos de pirotecnia no autorizados por las autoridades competentes; e) Los que ocuparen a menores de dieciocho (18) años y/o a personas no habilitadas para el manejo de explosivos, para la venta de elementos de pirotecnia. f) Los que estando autorizados para la venta de elementos de pirotecnia, realizaren modificaciones o transgresiones a las medidas de seguridad y condiciones de venta autorizada, salvo que el hecho constituya delito. g) Los que hicieren uso de armas de fuego, cuando ello no llegare a constituir delito, se aplicarán las normas previstas en la Ley Nacional Nº 20.249 y su decreto reglamentario.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "La Ley 8340 (Pirotecnia Sonora Cero) prohíbe en la provincia la pirotecnia con efectos audibles o sonoros y modificó el artículo 129. La sanción contravencional prevista incluye arresto de hasta 60 días o sus sustitutas y decomiso.",
   "palabras": "ley 8340 pirotecnia pirotecnia sonora cero fuegos artificiales bombas de estruendo rompe portones cohetes petardos pólvora explosivos venta pirotecnia menores decomiso armas de fuego"
@@ -988,280 +988,280 @@
  },
  {
   "numero": "132",
-  "texto": "La misma pena del artículo anterior se aplicará a quienes en los corsos u otros festejos populares arrojaren objetos peligrosos",
+  "texto": "La misma pena del artículo anterior se aplicará a quienes en los corsos incurrieran en tales faltas. De comprobarse que desde los domicilios ubicados en su trayecto se cometieren estos hechos, será responsable el propietario o inquilino del inmueble.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quienes en corsos u otros festejos populares arrojan objetos peligrosos.",
   "palabras": "corso festejo popular objetos peligrosos"
  },
  {
   "numero": "133",
-  "texto": "Atribuciones de la Policía de la Provincia",
+  "texto": "La Policía de la Provincia tendrá a su cargo la investigación de las contravenciones previstas por esta Ley.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Establece qué puede hacer la Policía de la Provincia dentro del proceso contravencional (labrar actas, aprehender en flagrancia, etc.).",
   "palabras": "policía atribuciones acta aprehensión flagrancia"
  },
  {
   "numero": "134",
-  "texto": "Ministerio Público",
+  "texto": "Durante el juicio, intervendrán el agente fiscal y el defensor oficial que por turno correspondan.\nLes serán aplicables todas las disposiciones existentes para los agentes fiscales y defensores oficiales.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Define la intervención del Ministerio Público en el proceso contravencional.",
   "palabras": "ministerio público"
  },
  {
   "numero": "135",
-  "texto": "Juez Competente",
+  "texto": "Será juez competente para entender en el proceso contravencional, un magistrado de Primera Instancia denominado Juez Contravencional, que forma parte del Poder Judicial.\nSu competencia territorial comprenderá el mismo territorio asignado a cada una de las Unidades Regionales de la Policía de la Provincia.\nLas unidades regionales Centro, Norte (Orán y Tartagal) y Sur, tendrán tantos Jueces Contravencionales como Correccionales existan al tiempo de la entrada en vigencia de esta Ley.\nEl número de jueces Contravencionales no será inferior a uno (1) por cada Unidad Regional.\nPara ser Juez Contravencional se requerirán las mismas condiciones que establece la Constitución de la Provincia para los Magistrados de Primera Instancia del Poder Judicial.\nTendrán las mismas inmunidades, remuneraciones e incompatibilidades que éstos.\nSerá asistido por el número de Secretarios que se disponga por Acordada de la Corte de Justicia y tendrá la dotación de personal que le asigne la Ley de Presupuesto.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Define quién es la autoridad (Juez) competente para juzgar las contravenciones.",
   "palabras": ""
  },
  {
   "numero": "136",
-  "texto": "Forma de la denuncia",
+  "texto": "Las denuncias pueden ser formuladas verbalmente o por escrito, ante la autoridad policial o ante el Juez. Si se hiciere verbalmente se levantará breve Acta que la sintetice. El Juez enviará en su caso el Acta a la autoridad policial que corresponda, a efectos que se proceda a la investigación.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la forma en que se debe presentar una denuncia contravencional.",
   "palabras": "denuncia"
  },
  {
   "numero": "137",
-  "texto": "Acta de prevención",
+  "texto": "Nota de Redacción (Vetado parcialmente por el Poder Ejecutivo) - El funcionario policial que investigue la presunta infracción labrará y firmará un Acta que contenga la siguiente información:\na) El lugar, la fecha y la hora de la presunta comisión del hecho.\nb) La descripción de éste.\nc) La disposición legal presuntamente infringida o la denominación corriente de la presunta infracción.\nd) El nombre y el domicilio del presunto autor y la constancia, en su caso, de haberse procedido a su aprehensión, con explicación de causa.\ne) El nombre y domicilio del propietario del comercio, establecimiento o local, cuando fuere de aplicación la pena de clausura y la constancia, en su caso, de haberse procedido a la clausura preventiva.\nf) La descripción de los elementos secuestrados.\ng) La firma de los testigos del hecho que estuviesen presentes al levantarse el Acta. Si el presunto contraventor estuviere presente, se le entregará una copia de ella.\nEl presunto contraventor podrá requerir copia del Acta en cualquier momento. La entrega deberá efectuarse de inmediato bajo constancia escrita.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula el acta de prevención que labra la policía al tomar conocimiento de una contravención.",
   "palabras": "acta prevención acta policial contravención"
  },
  {
   "numero": "138",
-  "texto": "Flagrancia. Aprehensión por la Policía",
+  "texto": "La policía podrá aprehender al presunto contraventor si la contravención imputada tuviese pena de arresto, cuando lo encuentre en flagrante contravención.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la aprehensión en flagrancia por parte de la Policía.",
   "palabras": "flagrancia aprehensión policía"
  },
  {
   "numero": "139",
-  "texto": "Remisión de actuaciones",
+  "texto": "La detención del presunto contraventor aprehendido deberá ser comunicada al Juez en el plazo más breve posible que no podrá exceder de cuatro (4) horas a contar desde el arresto. Conjuntamente se remitirán las actuaciones de prevención labradas.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la remisión de las actuaciones al juez competente.",
   "palabras": "remisión actuaciones"
  },
  {
   "numero": "140",
-  "texto": "Arresto preventivo",
+  "texto": "El Juez podrá, mediante auto fundado, disponer el arresto preventivo en caso de grave peligro de incomparencia futura, en cualquier momento del proceso.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula el arresto preventivo en el proceso contravencional.",
   "palabras": "arresto preventivo"
  },
  {
   "numero": "141",
-  "texto": "Incomunicación",
+  "texto": "En ningún caso el presunto contraventor podrá ser incomunicado.\nDeberá facilitársele la comunicación telefónica necesaria.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la incomunicación del detenido en el proceso contravencional.",
   "palabras": "incomunicación"
  },
  {
   "numero": "142",
-  "texto": "Clausura preventiva",
+  "texto": "En caso de flagrante contravención sancionada con pena de clausura, la policía podrá proceder a la clausura preventiva del comercio o local. Las actuaciones deberán ser remitidas al Juez en el término de cuatro (4) horas a contar desde la clausura.\nEl Juez podrá, mediante auto fundado, mantener o disponer la clausura preventiva si fuere necesaria para asegurar que no se produzcan consecuencias de la presunta contravención hasta la realización del juicio.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la clausura preventiva de locales en el proceso contravencional.",
   "palabras": "clausura preventiva"
  },
  {
   "numero": "143",
-  "texto": "Secuestro",
+  "texto": "El funcionario que investigue la contravención secuestrará los instrumentos de la infracción, otros objetos probatorios y los demás bienes que pudieren ser decomisados.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula el secuestro de objetos en el proceso contravencional.",
   "palabras": "secuestro secuestro de objetos"
  },
  {
   "numero": "144",
-  "texto": "Citación del presunto contraventor",
+  "texto": "El funcionario que investigue la contravención, si no aprehendiera al presunto contraventor, lo citará para que comparezca ante el Juez dentro de los tres (3) días siguientes a la citación, bajo apercibimiento de ser conducido por la fuerza pública en caso de incomparencia injustificada.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la citación del presunto contraventor a juicio.",
   "palabras": "citación presunto contraventor"
  },
  {
   "numero": "145",
-  "texto": "Término de presentación de actuaciones",
+  "texto": "Las actuaciones deberán ser presentadas ante el Juez al día siguiente de labradas, como máximo, cuando no rigieren plazos más breves.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Establece el término para la presentación de actuaciones.",
   "palabras": "término presentación"
  },
  {
   "numero": "146",
-  "texto": "Desestimación y archivo",
+  "texto": "Si fuere manifiesto que el hecho que hubiere motivado las actuaciones no constituye contravención alguna o que la acción correspondiente está prescripta, el Juez desestimará y archivará la actuación. La resolución será notificada al interesado y comunicada al Registro Provincial de Contraventores.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la desestimación y archivo de las actuaciones contravencionales.",
   "palabras": "desestimación archivo"
  },
  {
   "numero": "147",
-  "texto": "Los principios de oralidad, publicidad, celeridad e inmediación, regirán el proceso contravencional",
+  "texto": "Los principios de oralidad, publicidad, celeridad e inmediación, regirán el juicio contravencional.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Los principios de oralidad, publicidad, celeridad e inmediación rigen el proceso contravencional.",
   "palabras": "oralidad publicidad celeridad inmediación principios"
  },
  {
   "numero": "148",
-  "texto": "Primera audiencia (Vetado por el Poder Ejecutivo)",
+  "texto": "Si no desestimare la acción, el Juez oirá de inmediato al presunto contraventor, haciéndole saber previamente lo prescripto por el Artículo 150 y del contenido del Acta de Prevención. Si éste reconociere la autoría de la contravención que se le imputara, el Juez sin más trámite podrá dictar la sentencia que corresponda, siempre que el hecho esté acreditado por otros medios de pruebas.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Primera audiencia. Vetado por el Poder Ejecutivo.",
   "palabras": "audiencia"
  },
  {
   "numero": "149",
-  "texto": "Fijación de audiencia de juicio",
+  "texto": "Si el presunto contraventor no reconociere la autoría de la contravención que se le imputara, o si aún existiendo tal reconocimiento el Juez lo estimare conveniente, éste llamará a audiencia de juicio.\nSi el Juez dispusiere el arresto o la clausura preventivos, la audiencia de juicio deberá efectuarse dentro de cinco (5) días de la primera audiencia.\nSi no existieran medidas cautelares, la audiencia se fijará entre los cinco (5) y diez (10) días posteriores a la primera audiencia.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la fijación de la audiencia de juicio.",
   "palabras": "audiencia juicio"
  },
  {
   "numero": "150",
-  "texto": "Asistencia letrada",
+  "texto": "La asistencia letrada del presunto contraventor será necesaria en toda etapa del proceso. Aquél podrá proponer defensor de confianza o pedir que se le asigne uno de oficio y en tales casos el Juez deberá designarlos.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Reconoce el derecho del contraventor a tener un abogado defensor durante el proceso.",
   "palabras": "abogado defensor defensa letrada abogado"
  },
  {
   "numero": "151",
-  "texto": "Prueba",
+  "texto": "La prueba podrá ser ofrecida hasta tres (3) días antes de la audiencia de juicio. El Juez la ordenará desechando la que considere inconducente o superabundante. Deberá adoptar las medidas necesarias para que los oficios sean contestados y los dictámenes periciales presentados antes de la audiencia de juicio. La prueba será producida en su totalidad el día fijado para la audiencia y sólo excepcionalmente el Juez podrá prolongarla hasta el día siguiente.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la producción de prueba en el proceso contravencional.",
   "palabras": "prueba"
  },
  {
   "numero": "152",
-  "texto": "Citación y notificaciones",
+  "texto": "Las citaciones y notificaciones podrán ser realizadas por cédulas, telegramas con aviso de entrega, carta documento o a través de la Policía de la Provincia.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula las citaciones y notificaciones en el proceso contravencional.",
   "palabras": "citación notificaciones"
  },
  {
   "numero": "153",
-  "texto": "Oralidad y publicidad",
+  "texto": "La audiencia será oral y pública. Sin embargo deberá realizarse a puertas cerradas cuando razones de moralidad u orden público lo aconsejen.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la oralidad y publicidad del juicio contravencional.",
   "palabras": "oralidad publicidad"
  },
  {
   "numero": "154",
-  "texto": "Desarrollo del juicio",
+  "texto": "El Juez dirigirá la audiencia de juicio. Los testigos serán informados por el Juez respecto del hecho sobre el que deberán declarar.\nPrimero se expresarán libremente sobre lo que conozcan acerca de éste;\nluego podrán ser interrogados por las partes y finalmente por el Juez.\nEl Juez no permitirá interrogatorios inconducentes o superabundantes.\nSi el presunto contraventor se comportare incorrectamente, el Juez podrá separarlo de la audiencia y hacerlo llevar a un lugar cercano hasta que ella finalice. La audiencia continuará sin su presencia y a todo efecto, será representado por su defensor. Al final de la audiencia se le informará sobre su desarrollo.\nEl Juez podrá asimismo hacer retirar a personas del público, desalojar la sala o adoptar cualquier otra medida necesaria para el normal desenvolvimiento de la audiencia.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula el desarrollo del juicio contravencional.",
   "palabras": "juicio desarrollo"
  },
  {
   "numero": "155",
-  "texto": "Discusión final",
+  "texto": "Producida la prueba, el Juez concederá la palabra a la parte acusadora y al defensor, para que aleguen brevemente sobre ella.\nFinalmente oirá al imputado y de inmediato fallará el caso.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la discusión final del juicio contravencional.",
   "palabras": "discusión final"
  },
  {
   "numero": "156",
-  "texto": "Acta del debate",
+  "texto": "Se levantará un Acta del juicio que contendrá un resumen de debate y la sentencia dictada con la síntesis de sus fundamentos.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula el acta del debate del juicio contravencional.",
   "palabras": "acta debate"
  },
  {
   "numero": "157",
-  "texto": "Sentencia",
+  "texto": "La sentencia deberá ser absolutoria o condenatoria respecto del imputado y resolverá también sobre el destino de los efectos secuestrados y sobre las costas.\nLa prueba será valorada conforme a las reglas de la sana crítica racional.\nEn los casos en que la sentencia fuere absolutoria, la condena impuesta no fuere de arresto, o la condena de arresto se dejare en suspenso, o la pena de arresto impuesta se encontrare cumplida con el arresto preventivo sufrido, se ordenará la inmediata libertad del imputado que estuviera arrestado preventivamente.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula cómo debe dictarse la sentencia en un proceso contravencional.",
   "palabras": "sentencia fallo resolución"
  },
  {
   "numero": "158",
-  "texto": "Notificación",
+  "texto": "La sentencia se considerará notificada con su lectura en la audiencia, aunque alguna de las partes se hubiera retirado de la sala.\nSe dará copia del Acta a la parte que lo requiriese.\nCuando la complejidad del asunto o lo avanzado de la hora haga diferir la redacción de la sentencia, en la oportunidad prefijada se leerá tan solo su parte resolutiva y aquel acto se realizará bajo pena de nulidad, dentro de 3 días de cerrado el debate.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la notificación de la sentencia contravencional.",
   "palabras": "notificación"
  },
  {
   "numero": "159",
-  "texto": "Incomparecencia del presunto contraventor",
+  "texto": "En caso de que el presunto contraventor no concurriere a la audiencia del juicio el Juez suspenderá y ordenará el comparendo por la fuerza pública del presunto contraventor. Una vez habido, se proveerá sin más límite la realización del juicio. En caso negativo, se lo declarará rebelde y se ordenará su captura.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula las consecuencias de la incomparecencia del presunto contraventor a juicio.",
   "palabras": "incomparecencia"
  },
  {
   "numero": "160",
-  "texto": "Casación",
+  "texto": "Contra la sentencia y contra la resolución que desestima la acción sólo podrá interponerse recurso de casación por inobservancia o errónea aplicación de la ley sustantiva o menoscabo del derecho de defensa en juicio. Los demás autos serán irrecurribles. La casación deberá interponerse y fundarse en la forma prevista por el Código Procesal Penal.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula el recurso de casación en el proceso contravencional.",
   "palabras": "casación"
  },
  {
   "numero": "161",
-  "texto": "Quejas",
+  "texto": "Si el Juez denegara la concesión del recurso, el interesado podrá recurrir en queja ante la Corte.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula el recurso de queja en el proceso contravencional.",
   "palabras": "quejas"
  },
  {
   "numero": "162",
-  "texto": "Particular damnificado",
+  "texto": "El particular damnificado por la contravención no será parte del juicio, ni tendrá derecho a ejercer en este fuero acciones civiles derivadas del hecho. Podrá, sin embargo, aportar pruebas.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la intervención del particular damnificado en el proceso contravencional.",
   "palabras": "particular damnificado"
  },
  {
   "numero": "163",
-  "texto": "Menores",
+  "texto": "En caso que resultare un menor no punible por su edad como autor o víctima de una contravención, el Juez dará intervención al tribunal tutelar a los fines de la aplicación del régimen especial de menores, si lo considerare conveniente.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula el procedimiento cuando el contraventor es menor de edad.",
   "palabras": "menores procedimiento menor de edad"
  },
  {
   "numero": "164",
-  "texto": "Costas",
+  "texto": "Las costas del juicio únicamente se impondrán en caso de condena y consistirán en el pago de la tasa de justicia o cualquier otro tributo que se fije por actuación judicial y los honorarios devengados por los abogados, procuradores y peritos.\nEl Juez podrá, fundadamente, eximir total o parcialmente de las costas al condenado.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la imposición de costas en el proceso contravencional.",
   "palabras": "costas"
  },
  {
   "numero": "165",
-  "texto": "Plazos",
+  "texto": "A los efectos del cómputo de los plazos procesales determinados por días, no se tomarán en cuenta los sábados, domingos, feriados y no laborables. En cambio, si los plazos se determinan por horas, éstas se computarán corridas sin interrupciones.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Establece los plazos procesales en el proceso contravencional.",
   "palabras": "plazos"
  },
  {
   "numero": "166",
-  "texto": "Plazos para funcionamiento de Juzgados",
+  "texto": "Nota de Redacción (Vetado parcialmente por el Poder Ejecutivo) - Los Juzgados Contravencionales cuya jurisdicción fuera creada por esta Ley, serán puestos en funcionamiento cuando el Poder Ejecutivo provea los fondos necesarios en el ejercicio fiscal correspondiente e imputado a la partida del Poder Judicial.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Establece los plazos para el funcionamiento de los Juzgados Contravencionales.",
   "palabras": "plazos juzgados"
  },
  {
   "numero": "167",
-  "texto": "Policía y Juez Correccional",
+  "texto": "Hasta el funcionamiento de los juzgados creados en esta ley, el Jefe de la Policía de la Provincia o su reemplazante legal tendrá lugar a su cargo el juzgamiento de las contravenciones previstas en esta ley, manteniéndose a tales efectos transitoriamente operativas y sin perjuicio de lo dispuesto en el Artículo 169, las normas que para el procedimiento contravencional resultaban aplicables por la autoridad policial para el juzgamiento de las contravenciones al tiempo de la sanción de la presente ley.\nEl Juez Correccional continuar actuando como Tribunal de Apelación de las resoluciones que adopte el Jefe de Policía o su reemplazante legal, de acuerdo con las disposiciones vigentes del Código Procesal Penal.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la actuación de la Policía y del Juez Correccional en el proceso contravencional.",
   "palabras": "policía juez correccional"
  },
  {
   "numero": "168",
-  "texto": "Consulta",
+  "texto": "Las causas contravencionales previstas bajo sanción de arresto serán elevadas en consulta obligatoria e inmediata a los Jueces Correccionales en turno de cada distrito judicial. El Juez que interviene en la consulta no podrá entender luego en la apelación.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Regula la consulta en el proceso contravencional.",
   "palabras": "consulta"
  },
  {
   "numero": "169",
-  "texto": "Derogación",
+  "texto": "Deróganse las Leyes N.s. 1.813 (original 535), 5.640, 5.781, 6.075 y todas las disposiciones legales, edictos y reglamentos policiales que prevean trámites y figuras contravencionales, fuera de los previstos en este Código, a excepción de la Ley N. 6.913.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Deroga las normas anteriores sobre la materia.",
   "palabras": "derogación"
  },
  {
   "numero": "170",
-  "texto": "La presente Ley comenzará a regir a partir de los dos (2) meses de la fecha de su promulgación",
+  "texto": "La presente Ley comenzará a regir a partir de los dos (2) meses de la fecha de su publicación en el Boletín Oficial, plazo en el cual el Poder Ejecutivo, a través de la Secretaría de la Gobernación de Seguridad le dará la más amplia difusión al presente Código en los medios que estime oportuno, disponiendo la impresión de ejemplares oficiales al mismo fin",
   "libro": "Libro III — Procedimiento",
   "explicacion": "La ley comenzó a regir a los 2 meses de su promulgación.",
   "palabras": "vigencia"
  },
  {
   "numero": "171",
-  "texto": "Comuníquese al Poder Ejecutivo",
+  "texto": "Comuníquese al Poder Ejecutivo.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Comuníquese al Poder Ejecutivo.",
   "palabras": ""
