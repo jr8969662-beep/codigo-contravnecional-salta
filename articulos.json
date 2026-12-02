@@ -50,14 +50,14 @@
  },
  {
   "numero": "8",
-  "texto": "Cuando un hecho cayere bajo la sanción de este Código Contravencional y del Código Penal, será juzgado únicamente por el tribunal que entiende en el delito.\nLa acción contravencional quedará extinguida cualquiera fuera la resolución que recaiga sobre el delito, salvo el caso previsto por el Artículo 326 inciso 3. del Código Procesal Penal.\nEl mismo procedimiento se aplicará cuando exista conexidad entre una contravención y un delito. El Juez Contravencional remitirá informe de lo actuado y la extinción de la causa al tribunal que entienda en el delito.",
+  "texto": "Cuando un hecho cayere bajo la sanción de este Código Contravencional y del Código Penal, será juzgado únicamente por el tribunal que entiende en el delito.\nLa acción contravencional quedará extinguida cualquiera fuera la resolución que recaiga sobre el delito, salvo el caso previsto por el Artículo 326 inciso 3° del Código Procesal Penal.\nEl mismo procedimiento se aplicará cuando exista conexidad entre una contravención y un delito. El Juez Contravencional remitirá informe de lo actuado y la extinción de la causa al tribunal que entienda en el delito.",
   "libro": "Libro I — Parte General",
   "explicacion": "Si un hecho cae bajo el Código Contravencional y el Penal, se juzga solo por el tribunal del delito.",
   "palabras": "delito conexidad"
  },
  {
   "numero": "9",
-  "texto": "En materia contravencional no será aplicable el régimen de reincidencia del Código Penal de la Nación.\nSerá reincidente quien habiendo sido condenado por una contravención cualquiera, fuere nuevamente condenado por un nuevo hecho de la misma especie dentro del término de un (1) año a contar desde la condena.\nTranscurrido este plazo, la condena anterior no se tendrá en cuenta a los fines de esta disposición ni sus consecuencias previstas en otra.\nEn caso de reincidencia podrá implementarse la pena impuesta hasta lo máximo prevista en esta Ley.\nLa Corte de Justicia creará un Registro Provincial de Contraventores.\nLos Jueces que dicten sentencias condenatorias o absolutorias remitirán copias de las mismas una vez que se encuentren firmes al encargado de ese registro.",
+  "texto": "⚠️ Este artículo fue modificado por la Ley 7914. Texto pendiente de verificación.\nEn materia contravencional no será aplicable el régimen de reincidencia del Código Penal de la Nación.\nSerá reincidente quien habiendo sido condenado por una contravención cualquiera, fuere nuevamente condenado por un nuevo hecho de la misma especie dentro del término de un (1) año a contar desde la condena.\nTranscurrido este plazo, la condena anterior no se tendrá en cuenta a los fines de esta disposición ni sus consecuencias previstas en otra.\nEn caso de reincidencia podrá implementarse la pena impuesta hasta lo máximo prevista en esta Ley.\nLa Corte de Justicia creará un Registro Provincial de Contraventores.\nLos Jueces que dicten sentencias condenatorias o absolutorias remitirán copias de las mismas una vez que se encuentren firmes al encargado de ese registro.",
   "libro": "Libro I — Parte General",
   "explicacion": "El condenado por sentencia firme que comete una nueva contravención que afecta el mismo bien jurídico dentro del año, es declarado reincidente y la sanción puede agravarse en un tercio.",
   "palabras": "reincidencia reincidente"
@@ -274,7 +274,7 @@
  },
  {
   "numero": "40",
-  "texto": "Las acciones y las penas contravencionales se extinguirán:\na) Por la muerte del infractor.\nb) Por amnistía o indulto.\nc) Por prescripción.",
+  "texto": "⚠️ Este artículo fue modificado por la Ley 7914. Texto pendiente de verificación.\nLas acciones y las penas contravencionales se extinguirán:\na) Por la muerte del infractor.\nb) Por amnistía o indulto.\nc) Por prescripción.",
   "libro": "Libro I — Parte General",
   "explicacion": "Las acciones y penas contravencionales se extinguen por muerte del infractor, amnistía, indulto o prescripción.",
   "palabras": "extinción acciones penas muerte amnistía indulto prescripción"
@@ -1247,7 +1247,7 @@
  },
  {
   "numero": "169",
-  "texto": "Deróganse las Leyes N.s. 1.813 (original 535), 5.640, 5.781, 6.075 y todas las disposiciones legales, edictos y reglamentos policiales que prevean trámites y figuras contravencionales, fuera de los previstos en este Código, a excepción de la Ley N. 6.913.",
+  "texto": "Deróganse las Leyes N°s. 1.813 (original 535), 5.640, 5.781, 6.075 y todas las disposiciones legales, edictos y reglamentos policiales que prevean trámites y figuras contravencionales, fuera de los previstos en este Código, a excepción de la Ley N° 6.913.",
   "libro": "Libro III — Procedimiento",
   "explicacion": "Deroga las normas anteriores sobre la materia.",
   "palabras": "derogación"

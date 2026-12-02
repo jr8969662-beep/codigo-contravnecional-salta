@@ -368,3 +368,6 @@ No se listan títulos de capítulo ni texto de otros artículos que el PDF trae 
 - **Art. 137, 166 y 167**: el PDF es la ley promulgada y el decreto la vetó parcialmente. La web ya refleja el veto y en 137 y 166 agrega "Nota de Redacción (Vetado parcialmente por el Poder Ejecutivo)". Se copió tal cual.
 - **Art. 1**: el PDF dice "comentan" (error de la ley original); la web dice "cometan".
 - Se colapsaron espacios dobles y líneas en blanco múltiples. Los párrafos quedan separados por un solo salto de línea.
+
+- **Art. 9 y 40**: se agregó al principio del texto el aviso "⚠️ Este artículo fue modificado por la Ley 7914. Texto pendiente de verificación." Hay que sacarlo cuando se verifique el texto vigente.
+- **Símbolo "°"**: en la web había quedado como punto. Se corrigió contra el PDF en el art. 8 ("inciso 3°") y en el art. 169 ("N°s." y "N° 6.913"). El art. 106 bis y el 129 usan "Nº" (con "º") y no se tocaron.
