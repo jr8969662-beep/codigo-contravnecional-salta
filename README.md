@@ -10,7 +10,7 @@ Guía de consulta del **Código Contravencional de la Provincia de Salta (Ley 71
 - **Salto directo por número**: escribí `87`, `art 87` o `45 bis` y va directo al artículo.
 - **Filtros** por libro (Parte General, Contravenciones, Procedimiento) y por tipo de sanción (multa, arresto o ambas).
 - **Copiar, WhatsApp y link** en cada artículo, con el texto y la explicación ya formateados.
-- **Tamaño de letra** ajustable (A− / A+) y **modo oscuro**. Se recuerdan en el dispositivo.
+- **Tamaño de letra automático** según la pantalla (respeta el tamaño configurado en el celular) y **modo oscuro**, que se recuerda en el dispositivo.
 - **Instalable** en Android e iPhone, con botón "Instalar app".
 - **Sin internet**: después de la primera visita funciona offline.
 - **Aviso de actualización**: cuando se publica una versión nueva, la app lo avisa.
@@ -45,7 +45,7 @@ El campo `libro` tiene que ser exactamente uno de estos:
 ## Cómo publicar una actualización
 
 1. Hacé los cambios (por ejemplo, en `articulos.json`).
-2. En `sw.js`, subí el número de `VERSION` (por ejemplo, de `"v2"` a `"v3"`).
+2. En `sw.js`, subí el número de `VERSION` de a 1 (por ejemplo, de `5` a `6`). Es un número entero y se muestra en la página como "Versión 6".
 3. Subí los cambios a GitHub. Quien ya tenga la app instalada verá el aviso **"Hay una versión nueva"**.
 
 ## Probarlo en la PC

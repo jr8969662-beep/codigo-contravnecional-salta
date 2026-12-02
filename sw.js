@@ -1,12 +1,14 @@
-// Cambiá este número cada vez que publiques cambios: así los usuarios
-// que ya tienen la app instalada ven el aviso "Hay una versión nueva".
-const VERSION = "v4";
+// Número de versión (entero). Es el ÚNICO lugar donde se cambia: la página lo lee de acá
+// para mostrarlo. Subilo de a 1 en cada cambio publicado, así quienes ya tienen la app
+// instalada ven el aviso "Hay una versión nueva".
+const VERSION = 5;
 const CACHE = `contrav-salta-${VERSION}`;
 const ASSETS = [
   "./",
   "./index.html",
   "./articulos.json",
   "./manifest.json",
+  "./sw.js",
   "./icon.svg",
   "./icon-192.png",
   "./icon-512.png",

@@ -112,6 +112,11 @@ html.dark {
 }
 html.dark header { background: #050a0f; }
 html.dark .articulo .numero { color: var(--texto); }
+.version {
+  position: absolute; top: 16px; left: 16px; min-height: 44px; margin: 0;
+  display: flex; align-items: center; font-size: 0.875rem; font-weight: 600;
+  letter-spacing: 0.02em; color: #fff; opacity: 0.9;
+}
 .btn-tema {
   position: absolute; top: 16px; right: 16px;
   background: rgba(255,255,255,0.15); border: none; color: #fff;
@@ -143,17 +148,9 @@ mark {
 }
 html.dark mark { background: #facc15; color: #111; }
 
-html { font-size: calc(16px * var(--escala, 1)); }
-.btn-letra-grupo {
-  position: absolute; top: 16px; left: 16px; display: flex; gap: 8px;
-}
-.btn-letra {
-  background: rgba(255,255,255,0.15); border: none; color: #fff;
-  min-width: 44px; height: 44px; border-radius: 22px; cursor: pointer;
-  font-size: 1rem; font-weight: 700; padding: 0 12px;
-}
-.btn-letra:hover { background: rgba(255,255,255,0.25); }
-.btn-letra:disabled { opacity: 0.45; cursor: default; }
+/* Tamaño de letra automático: parte de la letra configurada en el celular (1rem en la raíz) y crece
+   un poco con el ancho de pantalla, hasta un tope para que no quede gigante en la computadora. */
+html { font-size: clamp(1rem, 0.9rem + 0.55vw, 1.125rem); }
 .btn-instalar {
   display: none; margin: 14px auto 0; background: var(--acento); color: var(--on-acento);
   border: none; border-radius: 24px; min-height: 48px; padding: 10px 20px; font-size: 1rem;
@@ -203,10 +200,7 @@ header { padding-top: 76px; }
 </head>
 <body>
 <header>
-  <div class="btn-letra-grupo" role="group" aria-label="Tamaño de letra">
-    <button class="btn-letra" id="letra-menos" aria-label="Achicar letra">A−</button>
-    <button class="btn-letra" id="letra-mas" aria-label="Agrandar letra">A+</button>
-  </div>
+  <p class="version" id="version" hidden></p>
   <button class="btn-tema" id="btn-tema" aria-label="Cambiar tema">🌙</button>
   <p class="eyebrow">PROVINCIA DE SALTA · LEY 7135</p>
   <h1>Código Contravencional</h1>
@@ -664,22 +658,14 @@ window.addEventListener("scroll", () => {
 }, { passive: true });
 btnTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
-// Tamaño de letra
-// El tamaño base (1) ya es el mínimo cómodo para el celular: A− solo vuelve a ese tamaño.
-const ESCALAS = [1, 1.15, 1.3, 1.5, 1.7];
-let idxEscala = 0;
-try { const g = parseInt(localStorage.getItem("escala2"), 10); if (g >= 0 && g < ESCALAS.length) idxEscala = g; } catch (e) {}
-const btnMenos = document.getElementById("letra-menos");
-const btnMas = document.getElementById("letra-mas");
-function aplicarEscala() {
-  document.documentElement.style.setProperty("--escala", ESCALAS[idxEscala]);
-  btnMenos.disabled = idxEscala === 0;
-  btnMas.disabled = idxEscala === ESCALAS.length - 1;
-  try { localStorage.setItem("escala2", idxEscala); } catch (e) {}
-}
-btnMenos.addEventListener("click", () => { if (idxEscala > 0) { idxEscala--; aplicarEscala(); } });
-btnMas.addEventListener("click", () => { if (idxEscala < ESCALAS.length - 1) { idxEscala++; aplicarEscala(); } });
-aplicarEscala();
+// Versión visible: se lee de VERSION en sw.js (único lugar donde se cambia).
+fetch("sw.js").then(r => r.text()).then(s => {
+  const m = s.match(/const\s+VERSION\s*=\s*(\d+)\s*;/);
+  if (!m) return;
+  const el = document.getElementById("version");
+  el.textContent = "Versión " + m[1];
+  el.hidden = false;
+}).catch(() => {});
 
 // Botón instalar
 const btnInstalar = document.getElementById("btn-instalar");
