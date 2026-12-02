@@ -1,6 +1,6 @@
 // Cambiá este número cada vez que publiques cambios: así los usuarios
 // que ya tienen la app instalada ven el aviso "Hay una versión nueva".
-const VERSION = "v3";
+const VERSION = "v4";
 const CACHE = `contrav-salta-${VERSION}`;
 const ASSETS = [
   "./",
