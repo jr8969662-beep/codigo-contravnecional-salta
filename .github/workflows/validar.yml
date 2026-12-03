@@ -1,0 +1,8 @@
+name: Validar artículos
+on: [push, pull_request]
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node validar.js

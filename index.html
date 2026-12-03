@@ -14,222 +14,343 @@
 <title>Código Contravencional de Salta | Guía con explicaciones</title>
 <style>
 :root {
-  --oscuro: #1c2b3a;
-  --medio: #2f4a63;
+  --primary: #16324f;
+  --primary-2: #24527a;
   --acento: #8a5a14;
+  --dorado: #c9923f;
   --on-acento: #ffffff;
-  --fondo: #f4f1ea;
+  --fondo: #f1f4f8;
   --card: #ffffff;
-  --texto: #1a1a1a;
-  --gris: #4b5563;
-  --borde: #cfc8b6;
-  --expl-bg: #fbf3e6;
-  --expl-texto: #4a3722;
+  --texto: #14202b;
+  --gris: #475569;
+  --borde: #d3dae3;
+  --borde-fuerte: #8b98a8;
+  --expl-bg: #fdf6e9;
+  --expl-texto: #3f2f1c;
   --wa: #0b6b38;
+  --sombra: 0 1px 2px rgba(16, 24, 40, .06), 0 6px 18px rgba(16, 24, 40, .06);
+  --tag-multa-bg: #e3eefb;   --tag-multa: #0b3a6b;
+  --tag-arresto-bg: #fde8e8; --tag-arresto: #7f1d1d;
+  --tag-ambas-bg: #efe7fb;   --tag-ambas: #4c1d95;
+  --radio: 14px;
+}
+html.dark {
+  --primary: #0b1722;
+  --primary-2: #1d4468;
+  --acento: #e0ae6a;
+  --dorado: #e0ae6a;
+  --on-acento: #12171d;
+  --fondo: #0f1620;
+  --card: #18222e;
+  --texto: #eef2f6;
+  --gris: #b6c2d0;
+  --borde: #2e3b4b;
+  --borde-fuerte: #7d8da0;
+  --expl-bg: #2a2318;
+  --expl-texto: #f0d9a8;
+  --wa: #4ade80;
+  --sombra: 0 1px 2px rgba(0, 0, 0, .4), 0 6px 18px rgba(0, 0, 0, .3);
+  --tag-multa-bg: #16324f;   --tag-multa: #bcdcff;
+  --tag-arresto-bg: #4a1d1d; --tag-arresto: #ffd0d0;
+  --tag-ambas-bg: #3a2760;   --tag-ambas: #e1d3ff;
 }
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 64px); }
+/* Tamaño de letra automático: parte de la letra configurada en el celular (1rem en la raíz) y crece
+   un poco con el ancho de pantalla, hasta un tope para que no quede gigante en la computadora. */
+html {
+  font-size: clamp(1.0625rem, 0.95rem + 0.55vw, 1.25rem);
+  scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 84px);
+  -webkit-text-size-adjust: 100%;
+}
 body {
   margin: 0;
   padding-top: env(safe-area-inset-top, 0px);
   padding-bottom: env(safe-area-inset-bottom, 0px);
-  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   background: var(--fondo);
   color: var(--texto);
+  line-height: 1.5;
   min-height: 100%;
   overflow-wrap: break-word;
 }
+:focus-visible { outline: 3px solid var(--dorado); outline-offset: 2px; border-radius: 6px; }
+button { font-family: inherit; }
+svg.ic { width: 1.25em; height: 1.25em; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- Encabezado ---------- */
 header {
-  position: relative;
-  background: var(--oscuro);
+  background: linear-gradient(160deg, var(--primary) 0%, var(--primary-2) 100%);
   color: #fff;
-  padding: 24px 16px 20px;
-  text-align: center;
+  padding: 0 16px 28px;
 }
-header .eyebrow { font-size: 0.875rem; letter-spacing: 0.08em; opacity: 0.85; margin: 0 0 6px; font-weight: 600; }
-header h1 { margin: 0 0 8px; font-size: min(2rem, 8.5vw); line-height: 1.2; overflow-wrap: normal; }
-header p { margin: 0; font-size: 1.0625rem; line-height: 1.5; opacity: 0.92; max-width: 620px; margin: 0 auto; }
-header .disclaimer {
-  max-width: 900px; margin: 14px auto 0; background: rgba(255,255,255,0.12);
-  border-radius: 8px; padding: 12px 14px; font-size: 0.9rem; line-height: 1.5; opacity: 1; text-align: left;
+.cab-barra {
+  max-width: 900px; margin: 0 auto; min-height: 72px; padding: 14px 0;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
 }
-.container { max-width: 900px; margin: 0 auto; padding: 16px 16px 60px; }
-.buscador { padding: 0 0 6px; }
+.marca { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 0.9375rem; letter-spacing: 0.02em; }
+.marca-ic {
+  width: 44px; height: 44px; border-radius: 12px; background: rgba(255,255,255,.14);
+  display: flex; align-items: center; justify-content: center; color: #f3d9a4; flex: none;
+}
+.marca-ic svg.ic { width: 26px; height: 26px; }
+.cab-der { display: flex; align-items: center; gap: 12px; }
+.version { margin: 0; font-size: 0.9375rem; font-weight: 600; color: #fff; opacity: .9; white-space: nowrap; }
+.version[hidden] { display: none; }
+.btn-tema {
+  width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(255,255,255,.35);
+  background: rgba(255,255,255,.12); color: #fff; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+}
+.btn-tema:hover { background: rgba(255,255,255,.22); }
+.btn-tema svg.ic { width: 24px; height: 24px; }
+.hero { max-width: 900px; margin: 0 auto; }
+header h1 {
+  margin: 8px 0 10px; font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.75rem, 8vw, 2.5rem); line-height: 1.15; font-weight: 700; overflow-wrap: normal;
+}
+.sub { margin: 0; font-size: 1.125rem; line-height: 1.5; opacity: .95; max-width: 640px; }
+.disclaimer {
+  margin: 20px 0 0; background: rgba(0,0,0,.22); border: 1px solid rgba(255,255,255,.22);
+  border-radius: 12px; padding: 14px 16px; font-size: 1rem; line-height: 1.5;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer svg.ic { margin-top: 2px; color: #f3d9a4; }
+.btn-instalar {
+  display: none; margin: 18px 0 0; background: #fff; color: var(--primary);
+  border: none; border-radius: 12px; min-height: 52px; padding: 10px 20px; font-size: 1.0625rem;
+  font-weight: 700; cursor: pointer; align-items: center; gap: 10px;
+}
+.btn-instalar.visible { display: inline-flex; }
+
+/* ---------- Buscador y filtros ---------- */
+.container { max-width: 900px; margin: 0 auto; padding: 0 16px 72px; }
 .buscar-barra {
   position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
-  background: var(--fondo); padding: 12px 0 10px;
+  background: var(--fondo); padding: 16px 0 12px;
+  box-shadow: 0 10px 12px -12px rgba(0,0,0,.35);
 }
+.campo { position: relative; }
+.campo > svg.ic { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--gris); pointer-events: none; width: 1.4em; height: 1.4em; }
 .buscador input {
-  width: 100%; min-height: 48px; padding: 12px 14px; border-radius: 10px; border: 2px solid var(--borde);
-  font-size: 1.0625rem; background: var(--card); color: var(--texto);
+  width: 100%; min-height: 58px; padding: 12px 56px 12px 52px; border-radius: 14px;
+  border: 2px solid var(--borde-fuerte); font-size: 1.125rem; background: var(--card); color: var(--texto);
+  box-shadow: var(--sombra); font-family: inherit;
 }
 .buscador input::placeholder { color: var(--gris); opacity: 1; }
-.buscador input:focus { outline: 3px solid var(--acento); outline-offset: 1px; border-color: var(--acento); }
-.tabs { display: flex; gap: 8px; margin-top: 4px; flex-wrap: wrap; }
-.tab {
-  min-height: 44px; padding: 8px 14px; border-radius: 22px; border: 1px solid var(--gris); background: var(--card);
-  font-size: 0.95rem; cursor: pointer; color: var(--texto); font-weight: 600; font-family: inherit;
+.buscador input:focus { outline: none; border-color: var(--primary-2); box-shadow: 0 0 0 4px rgba(36,82,122,.28); }
+html.dark .buscador input:focus { border-color: var(--dorado); box-shadow: 0 0 0 4px rgba(224,174,106,.3); }
+.btn-limpiar {
+  position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+  width: 48px; height: 48px; border: none; border-radius: 50%; background: transparent; color: var(--gris); cursor: pointer;
+  display: none; align-items: center; justify-content: center;
+}
+.campo.con-texto .btn-limpiar { display: flex; }
+.btn-limpiar:hover { background: var(--fondo); color: var(--texto); }
+.rotulo { display: block; font-size: 0.9375rem; font-weight: 700; color: var(--gris); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 8px; }
+.temas { margin-top: 12px; }
+.temas-lista, .tabs, .filtro-sancion { display: flex; gap: 8px; flex-wrap: wrap; }
+.tema-rapido, .tab, .chip {
+  min-height: 46px; padding: 8px 16px; border-radius: 23px; border: 1px solid var(--borde-fuerte); background: var(--card);
+  font-size: 1rem; cursor: pointer; color: var(--texto); font-weight: 600;
   display: inline-flex; align-items: center; justify-content: center; text-align: center;
 }
-.tab.activo { background: var(--oscuro); color: #fff; border-color: var(--oscuro); }
-.contador { font-size: 0.9rem; line-height: 1.4; color: var(--gris); margin: 10px 0 4px; }
+.tema-rapido { border-style: dashed; }
+.tema-rapido:hover, .tab:hover, .chip:hover { border-color: var(--primary-2); background: var(--fondo); }
+.tab.activo { background: var(--primary-2); color: #fff; border-color: var(--primary-2); }
+html.dark .tab.activo { background: var(--primary-2); }
+.chip.activo { background: var(--acento); color: var(--on-acento); border-color: var(--acento); }
+.filtros {
+  margin-top: 16px; background: var(--card); border: 1px solid var(--borde); border-radius: var(--radio);
+  padding: 16px; display: grid; gap: 16px; box-shadow: var(--sombra);
+}
+.contador { font-size: 1rem; line-height: 1.4; color: var(--texto); font-weight: 700; margin: 18px 0 4px; }
+.ayuda { font-size: 0.9375rem; line-height: 1.5; color: var(--gris); margin: 0; }
+.aviso-salto {
+  font-size: 1rem; line-height: 1.45; color: var(--texto); margin: 12px 0 0; font-weight: 600;
+  background: var(--card); border: 1px solid var(--borde); border-left: 5px solid var(--primary-2); border-radius: 10px; padding: 12px 14px;
+}
+
+/* ---------- Artículos ---------- */
+#lista { scroll-margin-top: 90px; }
 .libro-titulo {
-  font-size: 1.2rem; line-height: 1.3; font-weight: 700; color: var(--medio); margin: 24px 0 12px;
-  padding-bottom: 6px; border-bottom: 2px solid var(--borde);
+  margin: 32px 0 14px; padding-bottom: 10px; border-bottom: 2px solid var(--borde);
+  display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;
 }
+.lt-n { font-size: 0.9375rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--acento); }
+.lt-t { font-family: Georgia, "Times New Roman", serif; font-size: 1.4rem; line-height: 1.25; font-weight: 700; color: var(--texto); }
 .articulo {
-  position: relative;
-  background: var(--card); border: 1px solid var(--borde); border-radius: 12px;
-  padding: 16px; margin-bottom: 12px;
+  position: relative; background: var(--card); border: 1px solid var(--borde); border-radius: var(--radio);
+  border-left: 6px solid var(--dorado); box-shadow: var(--sombra);
+  padding: 18px 18px 16px; margin-bottom: 16px;
 }
-.articulo .numero { font-weight: 700; color: var(--oscuro); font-size: 1.3rem; line-height: 1.25; margin: 0 0 8px; }
+.art-cab { display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; flex-wrap: wrap; margin: 0 0 12px; }
+.articulo .numero { margin: 0; font-family: Georgia, "Times New Roman", serif; font-weight: 700; color: var(--texto); font-size: 1.5rem; line-height: 1.2; }
+.tag {
+  display: inline-flex; align-items: center; min-height: 32px; padding: 4px 12px; border-radius: 16px;
+  font-size: 0.9375rem; font-weight: 700; line-height: 1.2;
+}
+.tag.multa { background: var(--tag-multa-bg); color: var(--tag-multa); }
+.tag.arresto { background: var(--tag-arresto-bg); color: var(--tag-arresto); }
+.tag.ambas { background: var(--tag-ambas-bg); color: var(--tag-ambas); }
 .articulo .texto {
-  font-size: 1.0625rem; color: var(--texto); margin: 0 0 12px; line-height: 1.6;
+  font-size: 1.125rem; color: var(--texto); margin: 0 0 16px; line-height: 1.65;
   white-space: pre-line; overflow-wrap: anywhere;
 }
 .explicacion {
-  background: var(--expl-bg); border-left: 4px solid var(--acento); border-radius: 6px;
-  padding: 10px 12px; font-size: 1rem; color: var(--expl-texto); line-height: 1.55;
-  overflow-wrap: anywhere;
+  background: var(--expl-bg); border-radius: 10px; padding: 14px 16px; color: var(--expl-texto); overflow-wrap: anywhere;
 }
-.explicacion b { color: var(--acento); }
-.sin-resultados { text-align: center; color: var(--gris); padding: 30px 0; font-size: 1.0625rem; line-height: 1.5; }
-footer { text-align: center; font-size: 0.875rem; line-height: 1.5; color: var(--gris); padding: 20px 16px 30px; }
-footer p { font-size: 0.875rem; margin: 8px 0 0; }
-html.dark {
-  --oscuro: #0a1015;
-  --medio: #8fb0cc;
-  --acento: #e0ae6a;
-  --on-acento: #12171d;
-  --fondo: #12171d;
-  --card: #1c2229;
-  --texto: #f1f3f5;
-  --gris: #b4bcc8;
-  --borde: #3b4755;
-  --expl-bg: #2a2318;
-  --expl-texto: #f0d9a8;
-  --wa: #4ade80;
-}
-html.dark header { background: #050a0f; }
-html.dark .articulo .numero { color: var(--texto); }
-.version {
-  position: absolute; top: 16px; left: 16px; min-height: 44px; margin: 0;
-  display: flex; align-items: center; font-size: 0.875rem; font-weight: 600;
-  letter-spacing: 0.02em; color: #fff; opacity: 0.9;
-}
-.btn-tema {
-  position: absolute; top: 16px; right: 16px;
-  background: rgba(255,255,255,0.15); border: none; color: #fff;
-  width: 44px; height: 44px; border-radius: 50%; cursor: pointer;
-  font-size: 1.2rem; display: flex; align-items: center; justify-content: center;
-}
-.btn-tema:hover { background: rgba(255,255,255,0.25); }
-.btn-top {
-  position: fixed; bottom: 20px; right: 16px;
-  width: 48px; height: 48px; border-radius: 50%;
-  background: var(--oscuro); color: #fff; border: 2px solid rgba(255,255,255,0.4);
-  cursor: pointer; font-size: 1.3rem;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
-  opacity: 0; pointer-events: none; transition: opacity 0.2s;
-  z-index: 10;
-}
-.btn-top.visible { opacity: 1; pointer-events: auto; }
-.filtro-sancion { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
-.chip {
-  min-height: 44px; padding: 8px 14px; border-radius: 22px; border: 1px solid var(--gris);
-  background: var(--card); font-size: 0.9rem; cursor: pointer; font-family: inherit;
-  color: var(--texto); font-weight: 600;
-  display: inline-flex; align-items: center; justify-content: center; text-align: center;
-}
-.chip.activo { background: var(--acento); color: var(--on-acento); border-color: var(--acento); }
-mark {
-  background: #fde047; color: #111; padding: 0 2px;
-  border-radius: 2px;
-}
-html.dark mark { background: #facc15; color: #111; }
-
-/* Tamaño de letra automático: parte de la letra configurada en el celular (1rem en la raíz) y crece
-   un poco con el ancho de pantalla, hasta un tope para que no quede gigante en la computadora. */
-html { font-size: clamp(1rem, 0.9rem + 0.55vw, 1.125rem); }
-.btn-instalar {
-  display: none; margin: 14px auto 0; background: var(--acento); color: var(--on-acento);
-  border: none; border-radius: 24px; min-height: 48px; padding: 10px 20px; font-size: 1rem;
-  font-weight: 700; cursor: pointer; font-family: inherit;
-}
-.btn-instalar.visible { display: inline-block; }
-.acciones { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.expl-tit { display: flex; align-items: center; gap: 8px; font-size: 1rem; font-weight: 800; color: var(--acento); margin: 0 0 6px; }
+.explicacion p { margin: 0; font-size: 1.0625rem; line-height: 1.6; }
+.acciones { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--borde); }
 .btn-accion {
-  background: transparent; border: 1px solid var(--gris); color: var(--texto);
-  border-radius: 22px; min-height: 44px; padding: 8px 14px; font-size: 0.9rem; font-weight: 600;
-  cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-  font-family: inherit;
+  background: var(--card); border: 1px solid var(--borde-fuerte); color: var(--texto);
+  border-radius: 12px; min-height: 48px; padding: 8px 16px; font-size: 1rem; font-weight: 600;
+  cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
 }
-.btn-accion:hover { background: var(--fondo); }
+.btn-accion:hover { background: var(--fondo); border-color: var(--primary-2); }
 .btn-accion.wa { border-color: var(--wa); color: var(--wa); }
-.articulo.destacado { outline: 3px solid var(--acento); outline-offset: 2px; }
-.aviso-salto {
-  font-size: 0.95rem; line-height: 1.4; color: var(--medio); margin: 6px 0 0; font-weight: 600;
+.articulo.destacado { outline: 3px solid var(--primary-2); outline-offset: 3px; }
+html.dark .articulo.destacado { outline-color: var(--dorado); }
+mark { background: #fde047; color: #111; padding: 0 2px; border-radius: 3px; }
+html.dark mark { background: #facc15; color: #111; }
+.sin-resultados, .cargando {
+  text-align: center; color: var(--texto); padding: 28px 20px; font-size: 1.125rem; line-height: 1.55;
+  background: var(--card); border: 1px dashed var(--borde-fuerte); border-radius: var(--radio); margin-top: 20px;
 }
+
+.alerta { background: var(--tag-arresto-bg); color: var(--tag-arresto); border-radius: 10px; padding: 12px 14px; margin: 0 0 14px; font-weight: 700; font-size: 1rem; line-height: 1.5; }
+.btn-accion[aria-pressed="true"] { background: var(--acento); color: var(--on-acento); border-color: var(--acento); }
+a.btn-accion { text-decoration: none; }
+.guia { margin-top: 16px; background: var(--card); border: 1px solid var(--borde); border-radius: var(--radio); padding: 4px 16px; box-shadow: var(--sombra); }
+.guia summary { min-height: 48px; display: flex; align-items: center; font-weight: 700; cursor: pointer; }
+.guia li { margin: 0 0 10px; line-height: 1.55; }
+.ir-art:not(.tema-rapido) { background: none; border: none; padding: 4px 2px; min-height: 32px; color: inherit; font-size: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
+#recientes { margin-top: 14px; }
+#recientes[hidden] { display: none; }
+footer a { color: inherit; font-weight: 700; }
+
+/* ---------- Pie, avisos, volver arriba ---------- */
+footer { max-width: 900px; margin: 0 auto; padding: 0 16px 40px; color: var(--gris); font-size: 0.9375rem; line-height: 1.55; text-align: center; }
+footer .pie-caja { border-top: 2px solid var(--borde); padding-top: 20px; }
+footer p { margin: 10px 0 0; font-size: 0.9375rem; }
+.btn-top {
+  position: fixed; bottom: 20px; right: 16px; width: 52px; height: 52px; border-radius: 50%;
+  background: var(--primary-2); color: #fff; border: 2px solid rgba(255,255,255,.5); cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 6px 16px rgba(0,0,0,.3); opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 10;
+}
+.btn-top svg.ic { width: 26px; height: 26px; }
+.btn-top.visible { opacity: 1; pointer-events: auto; }
 .toast {
   position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(20px);
-  background: var(--oscuro); color: #fff; padding: 12px 18px; border-radius: 10px;
-  font-size: 1rem; box-shadow: 0 6px 18px rgba(0,0,0,0.3);
-  opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 30;
-  max-width: calc(100% - 32px); text-align: center;
+  background: #111c27; color: #fff; padding: 14px 20px; border-radius: 12px; font-size: 1.0625rem;
+  box-shadow: 0 8px 22px rgba(0,0,0,.35); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s;
+  z-index: 30; max-width: calc(100% - 32px); text-align: center;
 }
 .toast.visible { opacity: 1; transform: translateX(-50%) translateY(0); }
 .banner-update {
-  position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 40;
-  max-width: 520px; margin: 0 auto; background: var(--oscuro); color: #fff;
-  border-radius: 12px; padding: 12px 14px; display: none; align-items: center;
-  flex-wrap: wrap; gap: 8px 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.35); font-size: 1rem; line-height: 1.4;
+  position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 40; max-width: 560px; margin: 0 auto;
+  background: #111c27; color: #fff; border-radius: 14px; padding: 14px 16px; display: none; align-items: center;
+  flex-wrap: wrap; gap: 8px 12px; box-shadow: 0 10px 28px rgba(0,0,0,.4); font-size: 1.0625rem; line-height: 1.4;
 }
 .banner-update.visible { display: flex; }
 .banner-update span { flex: 1 1 160px; }
 .banner-update button {
-  background: var(--acento); color: var(--on-acento); border: none; border-radius: 8px;
-  min-height: 44px; padding: 8px 14px; font-weight: 700; cursor: pointer; font-size: 1rem; font-family: inherit;
+  background: var(--dorado); color: #12171d; border: none; border-radius: 10px;
+  min-height: 48px; padding: 8px 16px; font-weight: 700; cursor: pointer; font-size: 1.0625rem;
 }
-.banner-update .cerrar { background: transparent; color: #fff; min-width: 44px; padding: 8px; }
+.banner-update .cerrar { background: transparent; color: #fff; min-width: 48px; padding: 8px; }
 body:has(.banner-update.visible) .btn-top { display: none; }
 body:has(.banner-update.visible) .toast { bottom: 110px; }
-.cargando { text-align: center; color: var(--gris); padding: 30px 0; font-size: 1.0625rem; }
-header { padding-top: 76px; }
-@media (min-width: 640px) { header { padding-top: 24px; } }
+
+@media (min-width: 640px) {
+  header { padding-bottom: 36px; }
+  .articulo { padding: 22px 24px 18px; }
+  .filtros { grid-template-columns: 1fr 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
 </style>
 </head>
 <body>
 <header>
-  <p class="version" id="version" hidden></p>
-  <button class="btn-tema" id="btn-tema" aria-label="Cambiar tema">🌙</button>
-  <p class="eyebrow">PROVINCIA DE SALTA · LEY 7135</p>
-  <h1>Código Contravencional</h1>
-  <p>Guía de consulta del Código Contravencional con búsqueda por artículo, tema y palabras relacionadas.</p>
-  <div class="disclaimer">⚠️ Esta página es una guía de referencia informativa. No reemplaza el texto oficial ni el asesoramiento de un abogado. Ante cualquier trámite o proceso real, consultá siempre la norma vigente en el Boletín Oficial de Salta.</div>
-  <button class="btn-instalar" id="btn-instalar">📲 Instalar app en el celular</button>
+  <div class="cab-barra">
+    <div class="marca"><span class="marca-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0L5 7zM19 7l-3 7a3.5 3.5 0 0 0 6 0l-3-7z"/></svg></span><span>Ley 7135 · Provincia de Salta</span></div>
+    <div class="cab-der">
+      <p class="version" id="version" hidden></p>
+      <button class="btn-tema" id="btn-tema" aria-label="Cambiar tema"></button>
+    </div>
+  </div>
+  <div class="hero">
+    <h1>Código Contravencional de Salta</h1>
+    <p class="sub">Guía de consulta con búsqueda por artículo, tema y palabras relacionadas, y explicaciones en palabras simples.</p>
+    <div class="disclaimer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span>Esta página es una guía de referencia informativa. No reemplaza el texto oficial ni el asesoramiento de un abogado. Ante cualquier trámite o proceso real, consultá siempre la norma vigente en el Boletín Oficial de Salta.</span></div>
+    <button class="btn-instalar" id="btn-instalar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Instalar app en el celular</button>
+  </div>
 </header>
 <div class="container">
   <div class="buscador">
     <div class="buscar-barra">
-      <input type="text" id="buscar" aria-label="Buscar contravención"
-        placeholder="Número (87) o tema (ruido…)">
+      <div class="campo" id="campo">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input type="text" id="buscar" aria-label="Buscar contravención" placeholder="Buscá un número o tema" autocomplete="off" enterkeyhint="search">
+        <button type="button" class="btn-limpiar" id="btn-limpiar" aria-label="Borrar búsqueda"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+      </div>
     </div>
-    <div class="tabs" id="tabs" role="tablist" aria-label="Filtrar por libro"></div>
-    <div class="filtro-sancion" id="filtro-sancion" role="group" aria-label="Filtrar por tipo de sanción"></div>
-    <p class="contador" id="contador"></p>
-    <p class="contador">La búsqueda entiende palabras relacionadas, frases cotidianas y pequeños errores de escritura; no distingue mayúsculas ni acentos.</p>
+    <div class="temas">
+      <span class="rotulo">Temas frecuentes</span>
+      <div class="temas-lista"><button type="button" class="tema-rapido" data-q="ruido">Ruido</button><button type="button" class="tema-rapido" data-q="alcohol">Alcohol</button><button type="button" class="tema-rapido" data-q="pelea">Pelea</button><button type="button" class="tema-rapido" data-q="animales">Animales</button><button type="button" class="tema-rapido" data-q="basura">Basura</button><button type="button" class="tema-rapido" data-q="911">911</button><button type="button" class="tema-rapido" data-q="discriminación">Discriminación</button></div>
+    </div>
+    <details class="guia">
+      <summary>Me labraron un acta, ¿qué hago?</summary>
+      <ul>
+        <li>Pedí una copia del Acta. Podés requerirla en cualquier momento (<button type="button" class="ir-art" data-art="137">art. 137</button>).</li>
+        <li>Revisá que figuren lugar, fecha, hora, el hecho y la norma que se considera infringida (<button type="button" class="ir-art" data-art="137">art. 137</button>).</li>
+        <li>La aprehensión procede en flagrancia y si la contravención tiene pena de arresto (<button type="button" class="ir-art" data-art="138">art. 138</button>). Debe comunicarse al Juez en no más de 4 horas (<button type="button" class="ir-art" data-art="139">art. 139</button>).</li>
+        <li>No te pueden incomunicar y deben facilitarte una llamada (<button type="button" class="ir-art" data-art="141">art. 141</button>).</li>
+        <li>La asistencia de un abogado es necesaria en todo el proceso. Podés elegirlo o pedir uno de oficio (<button type="button" class="ir-art" data-art="150">art. 150</button>).</li>
+        <li>Si no te aprehenden, te citan para comparecer ante el Juez. No faltes: te pueden llevar por la fuerza pública (<button type="button" class="ir-art" data-art="144">art. 144</button>).</li>
+        <li>La prueba se puede ofrecer hasta 3 días antes de la audiencia de juicio (<button type="button" class="ir-art" data-art="151">art. 151</button>).</li>
+        <li>Contra la sentencia solo cabe recurso de casación, por los motivos que indica la ley (<button type="button" class="ir-art" data-art="160">art. 160</button>). Consultá el plazo con tu abogado enseguida.</li>
+      </ul>
+    </details>
+    <div class="filtros">
+      <div><span class="rotulo" id="rot-libro">Libro</span><div class="tabs" id="tabs" role="group" aria-labelledby="rot-libro"></div></div>
+      <div><span class="rotulo" id="rot-sancion">Tipo de sanción</span><div class="filtro-sancion" id="filtro-sancion" role="group" aria-labelledby="rot-sancion"></div></div>
+    </div>
+    <div id="recientes" hidden><span class="rotulo">Vistos recientemente</span><div class="temas-lista" id="recientes-lista"></div></div>
+    <p class="contador" id="contador" aria-live="polite"></p>
+    <p class="ayuda">La búsqueda entiende palabras relacionadas, frases cotidianas y pequeños errores de escritura; no distingue mayúsculas ni acentos.</p>
   </div>
   <p class="aviso-salto" id="aviso-salto" hidden></p>
   <div id="lista"><p class="cargando">Cargando artículos…</p></div>
 </div>
 <footer>
-  Código Contravencional de Salta · Ley 7135 · Incluye artículos incorporados/modificados y búsqueda por palabras relacionadas
-  <p>
-    La base incluye actualizaciones recientes del Código Contravencional, incluyendo las Leyes 8376 (2023), 8495 (2025) y 8530 (2026), además de normas complementarias como las Leyes 8038, 8039, 8270, 8277 y 8340.
-  </p>
+  <div class="pie-caja">
+    Código Contravencional de Salta · Ley 7135 · Incluye artículos incorporados/modificados y búsqueda por palabras relacionadas
+    <p>La base incluye actualizaciones recientes del Código Contravencional, incluyendo las Leyes 8376 (2023), 8495 (2025) y 8530 (2026), además de normas complementarias como las Leyes 8038, 8039, 8270, 8277 y 8340.</p>
+    <p>Última modificación del contenido: diciembre de 2026. Los textos todavía no fueron verificados contra una fuente oficial. <a href="https://boletinoficialsalta.gob.ar" target="_blank" rel="noopener">Boletín Oficial de Salta</a></p>
+  </div>
 </footer>
 <script>
 let datos = [];
+
+// Íconos (SVG en línea, se pintan con el color del texto)
+const IC = {
+  search: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>`,
+  x: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>`,
+  copy: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`,
+  chat: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg>`,
+  link: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>`,
+  moon: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>`,
+  sun: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>`,
+  up: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>`,
+  down: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>`,
+  info: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>`,
+  bulb: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg>`,
+  balance: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0L5 7zM19 7l-3 7a3.5 3.5 0 0 0 6 0l-3-7z"/></svg>`,
+};
 
 const libros = ["Todos", "Libro I — Parte General", "Libro II — Parte Especial (Contravenciones)", "Libro III — Procedimiento"];
 let filtroLibro = "Todos";
@@ -243,17 +364,16 @@ libros.forEach(l => {
   b.type = "button";
   b.className = "tab" + (l === "Todos" ? " activo" : "");
   b.textContent = l === "Todos" ? "Todos" : l.split("—")[0].trim();
-  b.setAttribute("role", "tab");
-  b.setAttribute("aria-selected", l === filtroLibro ? "true" : "false");
+  b.setAttribute("aria-pressed", l === filtroLibro ? "true" : "false");
   b.dataset.libro = l;
   b.addEventListener("click", () => {
     filtroLibro = l;
     document.querySelectorAll(".tab").forEach(t => {
       t.classList.remove("activo");
-      t.setAttribute("aria-selected", "false");
+      t.setAttribute("aria-pressed", "false");
     });
     b.classList.add("activo");
-    b.setAttribute("aria-selected", "true");
+    b.setAttribute("aria-pressed", "true");
     render();
     actualizarURL();
   });
@@ -273,7 +393,8 @@ const opcionesSancion = [
   { id: "todas", label: "Todas" },
   { id: "multa", label: "Solo multa" },
   { id: "arresto", label: "Solo arresto" },
-  { id: "ambas", label: "Multa + arresto" }
+  { id: "ambas", label: "Multa + arresto" },
+  { id: "guardados", label: "★ Guardados" }
 ];
 opcionesSancion.forEach(o => {
   const c = document.createElement("button");
@@ -281,10 +402,12 @@ opcionesSancion.forEach(o => {
   c.className = "chip" + (o.id === filtroSancion ? " activo" : "");
   c.textContent = o.label;
   c.dataset.sancion = o.id;
+  c.setAttribute("aria-pressed", o.id === filtroSancion ? "true" : "false");
   c.addEventListener("click", () => {
     filtroSancion = o.id;
-    document.querySelectorAll(".chip").forEach(x => x.classList.remove("activo"));
+    document.querySelectorAll(".chip").forEach(x => { x.classList.remove("activo"); x.setAttribute("aria-pressed", "false"); });
     c.classList.add("activo");
+    c.setAttribute("aria-pressed", "true");
     render();
     actualizarURL();
   });
@@ -309,6 +432,18 @@ inputBuscar.addEventListener("input", () => {
   clearTimeout(debounceURL);
   debounceURL = setTimeout(actualizarURL, 300);
 });
+document.getElementById("btn-limpiar").addEventListener("click", () => {
+  inputBuscar.value = "";
+  inputBuscar.focus();
+  render();
+  actualizarURL();
+});
+document.querySelectorAll(".tema-rapido").forEach(b => b.addEventListener("click", () => {
+  inputBuscar.value = b.dataset.q;
+  render();
+  actualizarURL();
+  document.getElementById("lista").scrollIntoView({ behavior: "smooth", block: "start" });
+}));
 
 // ---------- Utilidades ----------
 function normalizar(s) {
@@ -431,7 +566,7 @@ function urlArticulo(numero) {
 function textoArticulo(numero) {
   const a = datos.find(x => x.numero === numero);
   if (!a) return urlArticulo(numero);
-  let t = `*Artículo ${a.numero}* — Código Contravencional de Salta (Ley 7135)\n\n${a.texto}`;
+  let t = `*Artículo ${a.numero}* — Código Contravencional de Salta (Ley 7135)\n\n${a.revisar ? AVISO_REVISAR + "\n\n" : ""}${a.texto}`;
   if (a.explicacion) t += `\n\n_En palabras simples:_ ${a.explicacion}`;
   t += `\n\n${urlArticulo(numero)}`;
   return t;
@@ -472,10 +607,56 @@ document.addEventListener("click", (e) => {
   if (!btn) return;
   const num = btn.dataset.num;
   const accion = btn.dataset.accion;
+  if (!accion) return;
+  if (accion === "favorito") {
+    const ya = favoritos.includes(num);
+    favoritos = ya ? favoritos.filter(x => x !== num) : [...favoritos, num];
+    guardarLista("favoritos", favoritos);
+    btn.setAttribute("aria-pressed", ya ? "false" : "true");
+    btn.textContent = ya ? "☆ Guardar" : "★ Guardado";
+    if (filtroSancion === "guardados") render();
+    return;
+  }
+  registrarVisto(num);
   if (accion === "copiar") copiarTexto(textoArticulo(num), "📋 Artículo copiado");
   else if (accion === "whatsapp") window.open("https://wa.me/?text=" + encodeURIComponent(textoArticulo(num)), "_blank", "noopener");
   else if (accion === "link") compartirArticulo(num);
 });
+
+// ---------- Guardados y vistos recientemente (quedan solo en este dispositivo) ----------
+function leerLista(clave) {
+  try { const v = JSON.parse(localStorage.getItem(clave)); return Array.isArray(v) ? v : []; } catch (e) { return []; }
+}
+function guardarLista(clave, v) { try { localStorage.setItem(clave, JSON.stringify(v)); } catch (e) {} }
+let favoritos = leerLista("favoritos");
+let recientes = leerLista("recientes");
+function botonArt(n) { return `<button type="button" class="tema-rapido ir-art" data-art="${esc(n)}">Art. ${esc(n)}</button>`; }
+function pintarRecientes() {
+  const validos = recientes.filter(n => datos.some(a => a.numero === n));
+  document.getElementById("recientes").hidden = !validos.length;
+  document.getElementById("recientes-lista").innerHTML = validos.map(botonArt).join("");
+}
+function registrarVisto(n) {
+  if (!datos.some(a => a.numero === n)) return;
+  recientes = [n, ...recientes.filter(x => x !== n)].slice(0, 6);
+  guardarLista("recientes", recientes);
+  pintarRecientes();
+}
+function irArticulo(n) {
+  inputBuscar.value = n;
+  history.replaceState(null, "", "#art-" + encodeURIComponent(n));
+  render();
+  registrarVisto(n);
+  const el = document.getElementById("art-" + n);
+  if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+document.addEventListener("click", (e) => {
+  const b = e.target.closest(".ir-art");
+  if (b) irArticulo(b.dataset.art);
+});
+const URL_REPORTE = "https://github.com/jr8969662-beep/codigo-contravnecional-salta/issues/new";
+function urlReporte(n) { return URL_REPORTE + "?title=" + encodeURIComponent("Error en el artículo " + n); }
+const AVISO_REVISAR = "⚠️ Atención: el texto de este artículo no coincide con la ley y está pendiente de corrección. No lo uses; consultá la norma oficial.";
 
 // ---------- Salto directo por número ----------
 // Acepta: "87", "art 87", "art. 87", "artículo 45 bis", "74ter"
@@ -488,6 +669,7 @@ function numeroBuscado(q) {
 // ---------- Render ----------
 function render() {
   const q = inputBuscar.value.trim();
+  document.getElementById("campo").classList.toggle("con-texto", inputBuscar.value.length > 0);
   const consulta = normalizar(q);
   let terminos = consulta.split(/\s+/).filter(Boolean);
   const sinStop = terminos.filter(t => !STOPWORDS.has(t));
@@ -512,7 +694,8 @@ function render() {
   }
   if (!resultados.length) for (const a of datos) {
     if (filtroLibro !== "Todos" && a.libro !== filtroLibro) continue;
-    if (filtroSancion !== "todas" && detectarSancion(a) !== filtroSancion) continue;
+    if (filtroSancion === "guardados") { if (!favoritos.includes(a.numero)) continue; }
+    else if (filtroSancion !== "todas" && detectarSancion(a) !== filtroSancion) continue;
 
     if (!q) { resultados.push({ a, score: 0 }); continue; }
 
@@ -523,14 +706,14 @@ function render() {
   }
   if (q && !num) resultados.sort((x, y) => y.score - x.score);
 
-  document.getElementById("contador").textContent = `${resultados.length} de ${datos.length} artículos`;
+  document.getElementById("contador").textContent = `Mostrando ${resultados.length} de ${datos.length} artículos`;
 
   const lista = document.getElementById("lista");
   lista.innerHTML = "";
   if (resultados.length === 0) {
     const p = document.createElement("p");
     p.className = "sin-resultados";
-    p.textContent = 'No se encontraron artículos con esa búsqueda. Probá describiendo la situación con palabras simples, por ejemplo: "mi vecino hace mucho ruido de noche".';
+    p.textContent = filtroSancion === "guardados" && !q ? "Todavía no guardaste artículos. Tocá “☆ Guardar” en cualquiera." : 'No se encontraron artículos con esa búsqueda. Probá describiendo la situación con palabras simples, por ejemplo: "mi vecino hace mucho ruido de noche".';
     lista.appendChild(p);
     return;
   }
@@ -541,7 +724,8 @@ function render() {
       libroActual = a.libro;
       const h = document.createElement("div");
       h.className = "libro-titulo";
-      h.textContent = libroActual;
+      const [lt1, lt2] = libroActual.split(" — ");
+      h.innerHTML = `<span class="lt-n">${esc(lt1)}</span>` + (lt2 ? `<span class="lt-t">${esc(lt2)}</span>` : "");
       lista.appendChild(h);
     }
     const div = document.createElement("div");
@@ -549,16 +733,22 @@ function render() {
     div.id = `art-${a.numero}`;
     if (num && normalizar(a.numero) === num) div.classList.add("destacado");
     const n = esc(a.numero);
+    const sanc = detectarSancion(a);
+    const etiquetas = { multa: "Multa", arresto: "Arresto", ambas: "Multa y arresto" };
     div.innerHTML =
-      `<p class="numero">Artículo ${n}</p>` +
+      `<div class="art-cab"><h3 class="numero">Artículo ${n}</h3>` +
+        (etiquetas[sanc] ? `<span class="tag ${sanc}">${etiquetas[sanc]}</span>` : "") + `</div>` +
+      (a.revisar ? `<p class="alerta">${AVISO_REVISAR}</p>` : "") +
       `<p class="texto">${resaltar(a.texto, terminosHighlight)}</p>` +
       (a.explicacion
-        ? `<div class="explicacion"><b>En palabras simples:</b> ${resaltar(a.explicacion, terminosHighlight)}</div>`
+        ? `<div class="explicacion"><div class="expl-tit">${IC.bulb}En palabras simples</div><p>${resaltar(a.explicacion, terminosHighlight)}</p></div>`
         : "") +
       `<div class="acciones">` +
-        `<button class="btn-accion" data-accion="copiar" data-num="${n}" aria-label="Copiar artículo ${n}">📋 Copiar</button>` +
-        `<button class="btn-accion wa" data-accion="whatsapp" data-num="${n}" aria-label="Enviar artículo ${n} por WhatsApp">💬 WhatsApp</button>` +
-        `<button class="btn-accion" data-accion="link" data-num="${n}" aria-label="Compartir link del artículo ${n}">🔗 Link</button>` +
+        `<button class="btn-accion" data-accion="favorito" data-num="${n}" aria-pressed="${favoritos.includes(a.numero)}">${favoritos.includes(a.numero) ? "★ Guardado" : "☆ Guardar"}</button>` +
+        `<button class="btn-accion" data-accion="copiar" data-num="${n}" aria-label="Copiar artículo ${n}">${IC.copy}Copiar</button>` +
+        `<button class="btn-accion wa" data-accion="whatsapp" data-num="${n}" aria-label="Enviar artículo ${n} por WhatsApp">${IC.chat}WhatsApp</button>` +
+        `<button class="btn-accion" data-accion="link" data-num="${n}" aria-label="Compartir link del artículo ${n}">${IC.link}Link</button>` +
+        `<a class="btn-accion" href="${urlReporte(a.numero)}" target="_blank" rel="noopener">Reportar error</a>` +
       `</div>`;
     lista.appendChild(div);
   }
@@ -566,7 +756,7 @@ function render() {
 
 // ---------- Estado en URL ----------
 function actualizarURL() {
-  if (location.hash.startsWith("#art-")) return;
+  if (location.hash.startsWith("#art-")) history.replaceState(null, "", location.pathname + location.search);
   const params = new URLSearchParams();
   if (filtroLibro !== "Todos") params.set("libro", filtroLibro);
   if (filtroSancion !== "todas") params.set("sancion", filtroSancion);
@@ -581,7 +771,7 @@ function leerURL() {
   if (!raw) return;
   if (raw.startsWith("art-")) {
     setTimeout(() => {
-      const el = document.getElementById(raw);
+      const el = document.getElementById(decodeURIComponent(raw));
       if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
     }, 300);
     return;
@@ -593,14 +783,15 @@ function leerURL() {
     document.querySelectorAll(".tab").forEach(t => {
       const activo = t.dataset.libro === libro;
       t.classList.toggle("activo", activo);
-      t.setAttribute("aria-selected", activo ? "true" : "false");
+      t.setAttribute("aria-pressed", activo ? "true" : "false");
     });
   }
   const sancion = params.get("sancion");
-  if (sancion && ["multa","arresto","ambas","todas"].includes(sancion)) {
+  if (sancion && ["multa","arresto","ambas","todas","guardados"].includes(sancion)) {
     filtroSancion = sancion;
     document.querySelectorAll(".chip").forEach(c => {
       c.classList.toggle("activo", c.dataset.sancion === sancion);
+      c.setAttribute("aria-pressed", c.dataset.sancion === sancion ? "true" : "false");
     });
   }
   const q = params.get("q");
@@ -620,11 +811,13 @@ async function cargarDatos() {
   actualizarContadoresTabs();
   leerURL();
   render();
+  pintarRecientes();
+  if (location.hash.startsWith("#art-")) registrarVisto(decodeURIComponent(location.hash.slice(5)));
 }
 cargarDatos();
 </script>
 
-<button class="btn-top" id="btn-top" aria-label="Volver arriba">↑</button>
+<button class="btn-top" id="btn-top" aria-label="Volver arriba"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="banner-update" id="banner-update" role="alert">
   <span>Hay una versión nueva de la guía.</span>
@@ -637,7 +830,8 @@ cargarDatos();
 const btnTema = document.getElementById("btn-tema");
 function aplicarTema(oscuro) {
   document.documentElement.classList.toggle("dark", oscuro);
-  btnTema.textContent = oscuro ? "☀️" : "🌙";
+  btnTema.innerHTML = oscuro ? IC.sun : IC.moon;
+  btnTema.setAttribute("aria-label", oscuro ? "Cambiar a modo claro" : "Cambiar a modo oscuro");
   try { localStorage.setItem("tema", oscuro ? "dark" : "light"); } catch(e){}
 }
 (function initTema() {

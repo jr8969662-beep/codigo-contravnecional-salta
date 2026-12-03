@@ -599,49 +599,56 @@
   "texto": "Será sancionado con arresto de hasta diez (10) días o multa de hasta treinta (30) días, el que legalmente requerido por autoridad competente, se negare a suministrar o suministrare datos falsos relativos a su identidad, domicilio o residencia o informaciones análogas con respecto a personas bajo su cargo o dependencia, siempre que esta conducta no constituya delito.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien se niega a suministrar o da datos falsos sobre su identidad o domicilio a la autoridad competente.",
-  "palabras": "identidad datos falsos domicilio autoridad"
+  "palabras": "identidad datos falsos domicilio autoridad",
+  "revisar": true
  },
  {
   "numero": "82",
   "texto": "Será sancionado con multa de hasta cuarenta y cinco (45) días o arresto de hasta quince (15) días, el que en ocasión de un infortunio público o de un peligro común, o en la flagrancia de un delito, se niegue sin justo motivo a prestar auxilio o dar los informes y las indicaciones que le fueran requeridos por un oficial público en ejercicio de sus funciones, pudiendo hacerlo sin riesgo apreciable.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien se niega a prestar auxilio o dar informes en ocasión de un infortunio público, peligro común o flagrancia de delito, pudiendo hacerlo sin riesgo.",
-  "palabras": "auxilio infortunio peligro común flagrancia delito"
+  "palabras": "auxilio infortunio peligro común flagrancia delito",
+  "revisar": true
  },
  {
   "numero": "83",
   "texto": "Será sancionado con multa de hasta veinticuatro (24) días o arresto de hasta ocho (8) días, el que arranque, marque, adultere, remueva o haga ilegible en cualquier forma avisos o carteles que haya mandado fijar la autoridad provincial.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien arranca, marca, adultera, remueve o hace ilegible avisos o carteles de la autoridad provincial.",
-  "palabras": "avisos carteles autoridad provincial dañar"
+  "palabras": "avisos carteles autoridad provincial dañar",
+  "revisar": true
  },
  {
   "numero": "84",
   "texto": "Será sancionado con multa de hasta quince (15) días o arresto de hasta cinco (5) días, sin perjuicio del secuestro de lo retenido indebidamente, siempre que esta conducta no constituya delito, el funcionario o empleado público provincial que al cesar en su cargo retenga indebidamente medallas, distintivos o insignias propias de la administración.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona al funcionario o empleado público que al cesar en su cargo retiene indebidamente medallas, distintivos o insignias.",
-  "palabras": "funcionario medallas distintivos insignias retener"
+  "palabras": "funcionario medallas distintivos insignias retener",
+  "revisar": true
  },
  {
   "numero": "85",
   "texto": "Será sancionado con multa de hasta cuarenta y cinco (45) días o arresto de hasta quince (15) días, el que por una condena recaída en juicio contravencional se hallare inhabilitado y quebrantare dicha pena.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien estando inhabilitado por condena contravencional quebranta dicha pena.",
-  "palabras": "inhabilitación quebrantar pena"
+  "palabras": "inhabilitación quebrantar pena",
+  "revisar": true
  },
  {
   "numero": "86",
   "texto": "Será sancionado con arresto de hasta treinta (30) días o multa de hasta treinta (30) días, el propietario o gerente responsable de hotel, posada, casa de hospedaje o inquilinato, que no lleve los registros exigidos por la autoridad provincial competente relativos a la identidad, al domicilio y a la entrada y salida de los pasajeros, huéspedes o inquilinos.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona al propietario o gerente de hotel, posada o inquilinato que no lleva los registros de identidad y domicilio de huéspedes.",
-  "palabras": "hotel posada hospedaje inquilinato registros huéspedes"
+  "palabras": "hotel posada hospedaje inquilinato registros huéspedes",
+  "revisar": true
  },
  {
   "numero": "87",
   "texto": "Será sancionado con arresto de hasta veinticinco (25) días o multa de hasta veinticinco (25) días, el dueño, gerente o empleado responsable de casa de préstamos, empeños, remates y vendedor de cosas usadas, que no lleve los registros referentes al nombre y domicilio de los compradores y vendedores, y todas las circunstancias relativas a las operaciones.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona al responsable de casa de préstamos, empeños, remates o venta de cosas usadas que no lleva los registros de compradores y vendedores.",
-  "palabras": "préstamos empeños remates cosas usadas registros"
+  "palabras": "préstamos empeños remates cosas usadas registros",
+  "revisar": true
  },
  {
   "numero": "88",
@@ -697,35 +704,40 @@
   "texto": "Será sancionado con arresto de hasta veinte (20) días o multa de hasta cuarenta (40) días, el que destruyere o dañare nidos, huevos o crías de animales silvestres, o el que destruyere o dañare la flora autóctona.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien destruye o daña nidos, huevos o crías de animales silvestres, o la flora autóctona.",
-  "palabras": "nidos huevos crías animales silvestres flora autóctona"
+  "palabras": "nidos huevos crías animales silvestres flora autóctona",
+  "revisar": true
  },
  {
   "numero": "93",
   "texto": "Serán sancionados con trabajo comunitario de uno (1) a quince (15) días, multa de hasta cuarenta y cinco (45) días o arresto de hasta quince (15) días: 1) Quien pelee o tome parte en una agresión en lugar público o de acceso público o quien incite a ello. 2) Quien con propósito de hostilidad o de burla, perturbe una reunión política, ceremonia religiosa, funeral o espectáculo público.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien pelea o agrede en lugar público, y a quien con hostilidad o burla perturba reuniones políticas, ceremonias religiosas, funerales o espectáculos.",
-  "palabras": "pelea agresión lugar público hostilidad burla reunión política ceremonia religiosa funeral"
+  "palabras": "pelea agresión lugar público hostilidad burla reunión política ceremonia religiosa funeral",
+  "revisar": true
  },
  {
   "numero": "94",
   "texto": "Será sancionado con multa de trabajo comunitario de hasta cuarenta y cinco (45) días quien intimide u hostigue mediante insinuaciones físicas o verbales con contenido sexual a otra persona, en lugares públicos o privados con acceso público, siempre que su accionar no constituya delito.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona la intimidación u hostigamiento con insinuaciones físicas o verbales de contenido sexual en lugares públicos o de acceso público.",
-  "palabras": "acoso callejero acoso sexual intimidación hostigamiento insinuaciones contenido sexual espacio público"
+  "palabras": "acoso callejero acoso sexual intimidación hostigamiento insinuaciones contenido sexual espacio público",
+  "revisar": true
  },
  {
   "numero": "95",
   "texto": "Será sancionado con multa de hasta cuarenta y cinco (45) días o arresto de hasta quince (15) días o trabajo comunitario de uno (1) a quince (15) días: 1) El que, por hostilidad, burla o cualquier motivo injustificado, perturbe una reunión política, ceremonia religiosa, funeral o espectáculo público. 2) El que, sin derecho, se introduzca en un domicilio o en un lugar destinado a habitación.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien perturba reuniones políticas, ceremonias religiosas, funerales o espectáculos, y a quien se introduce sin derecho en un domicilio.",
-  "palabras": "perturbar reunión política ceremonia religiosa funeral introducir domicilio"
+  "palabras": "perturbar reunión política ceremonia religiosa funeral introducir domicilio",
+  "revisar": true
  },
  {
   "numero": "96",
   "texto": "Será sancionado con multa de hasta cuarenta y cinco (45) días o arresto de hasta quince (15) días o trabajo comunitario de uno (1) a quince (15) días: 1) El que, por hostilidad, burla o cualquier motivo injustificado, perturbe una reunión política, ceremonia religiosa, funeral o espectáculo público. 2) El que ofendiere el pudor de las personas.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien perturba reuniones políticas, ceremonias religiosas, funerales o espectáculos, y a quien ofende el pudor de las personas.",
-  "palabras": "perturbar reunión pudor ofensa moral pública"
+  "palabras": "perturbar reunión pudor ofensa moral pública",
+  "revisar": true
  },
  {
   "numero": "97",
@@ -823,7 +835,8 @@
   "texto": "Sin perjuicio de las penas establecidas y de las competencias municipales, la autoridad podrá clausurar el local",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sin perjuicio de las penas, la autoridad puede clausurar el local.",
-  "palabras": "clausura local"
+  "palabras": "clausura local",
+  "revisar": true
  },
  {
   "numero": "109",
@@ -851,14 +864,16 @@
   "texto": "Serán sancionados con multa de hasta veinte (20) días, comiso de las máquinas o elementos de juego",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona con multa y comiso de las máquinas o elementos de juego a quien los utilice o permita su uso.",
-  "palabras": "máquinas tragamonedas máquinas de juego"
+  "palabras": "máquinas tragamonedas máquinas de juego",
+  "revisar": true
  },
  {
   "numero": "113",
   "texto": "Ser sancionado con arresto de hasta diez (10) días o sus sustitutos y en su caso comiso — mendicidad organizada",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona la mendicidad organizada, con arresto o sustitutos y comiso en su caso.",
-  "palabras": "mendicidad organizada pedir dinero explotación mendicidad"
+  "palabras": "mendicidad organizada pedir dinero explotación mendicidad",
+  "revisar": true
  },
  {
   "numero": "114",
@@ -879,63 +894,72 @@
   "texto": "Adhiérese la provincia de Salta al Régimen de Contravenciones de Tránsito incluido en el Código Nacional",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "La provincia de Salta adhiere al Régimen de Contravenciones de Tránsito del Código Nacional.",
-  "palabras": "tránsito adhesión"
+  "palabras": "tránsito adhesión",
+  "revisar": true
  },
  {
   "numero": "117",
   "texto": "Será sancionado con arresto de hasta diez (10) días o multa de diez (10) días, el que desobedeciere una orden de la autoridad o se resistiere a ella.",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien desobedece una orden de la autoridad o se resiste a ella.",
-  "palabras": "resistencia autoridad policía desobediencia resistirse"
+  "palabras": "resistencia autoridad policía desobediencia resistirse",
+  "revisar": true
  },
  {
   "numero": "118",
   "texto": "Será sancionado con arresto de hasta diez (10) días o sus sustitutas, el que ofreciere resistencia leve a la autoridad",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien ofrece resistencia leve a la autoridad.",
-  "palabras": "resistencia autoridad policía resistirse"
+  "palabras": "resistencia autoridad policía resistirse",
+  "revisar": true
  },
  {
   "numero": "119",
   "texto": "Será sancionado con arresto de hasta quince (15) días o sus sustitutas, el que usare indebidamente uniformes o distintivos",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien usa indebidamente uniformes o distintivos.",
-  "palabras": "uniforme policía uniforme falso distintivo"
+  "palabras": "uniforme policía uniforme falso distintivo",
+  "revisar": true
  },
  {
   "numero": "120",
   "texto": "Será sancionado con arresto de hasta veinte (20) días o sus sustitutas, el que impidiere u obstaculizare un servicio público",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien impide u obstaculiza un servicio público.",
-  "palabras": "servicio público obstaculizar impedir servicio"
+  "palabras": "servicio público obstaculizar impedir servicio",
+  "revisar": true
  },
  {
   "numero": "121",
   "texto": "Será sancionado con arresto de hasta diez (10) días o sus sustitutas, el que ensuciare o deteriorare bienes públicos",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien ensucia o deteriora bienes públicos.",
-  "palabras": "dañar ensuciar bienes públicos"
+  "palabras": "dañar ensuciar bienes públicos",
+  "revisar": true
  },
  {
   "numero": "122",
   "texto": "Será sancionado con arresto de hasta quince (15) días o sus sustitutas, el que dañare señalización o mobiliario urbano",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien daña señalización o mobiliario urbano.",
-  "palabras": "señalización mobiliario urbano cartel banco plaza"
+  "palabras": "señalización mobiliario urbano cartel banco plaza",
+  "revisar": true
  },
  {
   "numero": "123",
   "texto": "Será sancionado con arresto de hasta diez (10) días o sus sustitutas, el que perturbare el descanso o la tranquilidad — ruidos molestos",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien perturba el descanso o la tranquilidad de los vecinos, por ejemplo con ruidos molestos.",
-  "palabras": "ruidos molestos ruido música fuerte vecinos descanso tranquilidad"
+  "palabras": "ruidos molestos ruido música fuerte vecinos descanso tranquilidad",
+  "revisar": true
  },
  {
   "numero": "124",
   "texto": "Sufrirán hasta veinte (20) días de arresto o sus sustitutas: a) los que organizaren rifas o loterías no autorizadas",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quienes organizan rifas o loterías no autorizadas.",
-  "palabras": "rifa lotería no autorizada bingo juego"
+  "palabras": "rifa lotería no autorizada bingo juego",
+  "revisar": true
  },
  {
   "numero": "125",
@@ -949,7 +973,8 @@
   "texto": "(Vetado parcialmente por el Poder Ejecutivo) Será sancionado quien exhibiere espectáculos no aptos para menores",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quien exhibe espectáculos no aptos para menores. Vetado parcialmente por el Poder Ejecutivo.",
-  "palabras": "espectáculo menores contenido no apto"
+  "palabras": "espectáculo menores contenido no apto",
+  "revisar": true
  },
  {
   "numero": "127",
@@ -977,14 +1002,16 @@
   "texto": "Serán sancionados con arresto de hasta diez (10) días o sus sustitutas, los que ofrecieren espectáculos ambulantes sin permiso",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quienes ofrecen espectáculos ambulantes sin permiso.",
-  "palabras": "espectáculo ambulante permiso"
+  "palabras": "espectáculo ambulante permiso",
+  "revisar": true
  },
  {
   "numero": "131",
   "texto": "Serán sancionados con iguales penas a las establecidas en el artículo anterior quienes realizaren rifas en la vía pública",
   "libro": "Libro II — Parte Especial (Contravenciones)",
   "explicacion": "Sanciona a quienes realizan rifas en la vía pública sin autorización.",
-  "palabras": "rifa vía pública"
+  "palabras": "rifa vía pública",
+  "revisar": true
  },
  {
   "numero": "132",

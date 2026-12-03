@@ -1,7 +1,7 @@
 // Número de versión (entero). Es el ÚNICO lugar donde se cambia: la página lo lee de acá
 // para mostrarlo. Subilo de a 1 en cada cambio publicado, así quienes ya tienen la app
 // instalada ven el aviso "Hay una versión nueva".
-const VERSION = 5;
+const VERSION = 6;
 const CACHE = `contrav-salta-${VERSION}`;
 const ASSETS = [
   "./",

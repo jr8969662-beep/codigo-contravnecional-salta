@@ -15,6 +15,10 @@ Guía de consulta del **Código Contravencional de la Provincia de Salta (Ley 71
 - **Sin internet**: después de la primera visita funciona offline.
 - **Aviso de actualización**: cuando se publica una versión nueva, la app lo avisa.
 
+## Verificar los artículos
+
+`node validar.js` revisa números repetidos, campos vacíos y nombres de libro (GitHub lo corre en cada push). Los artículos con `"revisar": true` muestran una advertencia en la app: quitá esa marca cuando corrijas el texto.
+
 ## Archivos
 
 | Archivo | Para qué sirve |
